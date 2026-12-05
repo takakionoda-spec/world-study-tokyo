@@ -1,5 +1,109 @@
 [
   {
+    "slug": "how-breathing-shapes-brainwaves-and-memory",
+    "category": "methods",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-04T16:48:15.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#F4DEC6"
+    },
+    "title": {
+      "en": "How Breathing Shapes Brainwaves and Memory",
+      "ja": "呼吸のリズムが脳波と記憶をつなぐメカニズム"
+    },
+    "dek": {
+      "en": "New research shows that the brain tracks the distinct shape of every breath, linking respiration directly to the neural rhythms behind memory and emotion.",
+      "ja": "呼吸のわずかな変化が、記憶や感情を司る脳波と連動していることが最新の研究で明らかに。呼吸と認知機能の知られざる関係に迫ります。"
+    },
+    "author": {
+      "en": "WORLD STUDY TOKYO Editors",
+      "ja": "WORLD STUDY TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Cognitive Science",
+        "ja": "認知科学"
+      },
+      {
+        "en": "Neuroscience",
+        "ja": "神経科学"
+      },
+      {
+        "en": "Study Methods",
+        "ja": "学習法"
+      },
+      {
+        "en": "Exam Stress",
+        "ja": "受験ストレス"
+      }
+    ],
+    "body": {
+      "en": [
+        "Researchers have uncovered a direct, continuous link between the physical act of breathing and the electrical rhythms of the human brain. Published in late 2026, the findings demonstrate that neural circuits do not simply operate in the background while we breathe; they actively track the precise shape and timing of every inhalation and exhalation.",
+        "The study reveals that subtle shifts in respiratory patterns are immediately reflected in brainwaves associated with memory consolidation (the neural process of turning short-term memories into lasting ones), emotional regulation, and higher-order thinking. This suggests that the ancient practice of breath-focus has a profound physiological foundation that modern neuroscience is only beginning to map.",
+        "> \"The brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking.\"",
+        "For students and lifelong learners, this connection offers a tangible entry point into cognitive control. When concentration falters or anxiety spikes during high-stakes testing, the physiological link between respiration and neural firing provides a direct physical mechanism to reset mental state.",
+        "While the initial laboratory findings focus on basic neural mechanics, the broader implications extend into how we structure study environments, manage pre-exam stress, and design learning routines that respect the body's physical rhythms.",
+        "As researchers continue to explore how respiratory pacing can be deliberately used to optimize cognitive performance, the challenge for educators will be translating these physiological insights into practical habits for everyday learners."
+      ],
+      "ja": [
+        "人間の脳が呼吸の物理的なリズムを細かく追跡し、吸気と呼気のわずかな違いが脳内の電気信号に直接反映されていることが、最新の科学的調査で明らかになりました。",
+        "研究チームによると、呼吸のパターンにおける微細な変化は、記憶の定着（短期的な記憶を長期的な記憶として脳に刻み込む神経プロセス）や感情の調整、論理的思考を司る脳波と密接に連動しています。呼吸と心はこれまで以上に深く結びついていることが示された形です。",
+        "> 「脳はすべての呼吸の独自の形を注意深く追跡しており、呼吸のわずかな変化が記憶、感情、思考に関連する脳波に反映されている」",
+        "受験勉強や資格試験の直前、緊張で思考がまとまらなくなる現象は多くの学習者が経験するものです。呼吸と脳波の直接的なつながりが解明されたことで、意識的な呼吸法が単なる気休めではなく、脳の認知機能を物理的に整える合理的な手段であることが裏付けられつつあります。",
+        "今後は、こうした生理学的知見を日々の学習リズムや休憩の取り方にどう落とし込んでいくかが、家庭での学びを支える新しい視点となるでしょう。",
+        "基礎研究の段階から、日々の机に向かう習慣やメンタルケアへの応用まで、呼吸という最も基本的な生体活動を見つめ直すアプローチが始まっています。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "This research translates the ancient intuition of breath-focus into hard neuroscience, showing that how we breathe directly influences how our brain processes and retains information.",
+        "For Tokyo families navigating intense examination seasons—from junior high entrance exams (中学受験) to university common tests (大学入学共通テスト)—managing the physical toll of stress is a constant challenge for students.",
+        "Within the next 1 to 3 years, as brain-based learning methods gain traction in major juku like SAPIX or Yotsuya Otsuka, expect to see pre-exam breathing routines integrated into standard test-preparation strategies.",
+        "While traditional Japanese education has long valued mental discipline through practice, institutions are increasingly receptive to evidence-based physiological techniques that help students manage cognitive load during high-stakes evaluations.",
+        "Breathing is an accessible tool that requires no special software or financial investment, offering a grounded way for students to regain focus amidst the fast-paced demands of modern academic life."
+      ],
+      "ja": [
+        "今回の研究は、古くから言われてきた「深呼吸をすれば落ち着く」という感覚の裏にある、脳科学的なメカニズムを解き明かすものです。",
+        "中学受験や大学入学共通テスト（大学入試センター試験の後継として2021年から始まった共通試験）に向けて日々机に向かう東京の受験生たちにとって、試験本番の緊張や日々の学習疲労は避けて通れない課題です。",
+        "大手学習塾や個別指導の現場では、単なる暗記の技術だけでなく、コンディションを整える方法論への関心が高まっており、こうした生理学的知見は数年のうちに学習プログラムの一部として取り入れられていく可能性があります。",
+        "日本の伝統的な稽古事や受験指導でも「心身の統一」は重視されてきましたが、現代の科学的根拠に裏打ちされた呼吸法は、子どもたちが自らプレッシャーをコントロールするための心強い味方になります。",
+        "特別な道具も費用も必要とせず、毎日の机に向かう前に試せる呼吸の工夫は、忙しい東京の家庭の日常にそっと寄り添う実践的なアプローチです。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "How the physical rhythm of breathing directly shapes your brainwaves and memory.",
+        "ja": "呼吸の物理的リズムが脳波と記憶に与える影響"
+      },
+      "whoForWhat": {
+        "en": "For Tokyo families supporting a student through high-stakes exam preparation and seeking evidence-based ways to manage stress.",
+        "ja": "中学受験や大学受験を控え、日々の学習におけるストレスや集中力の維持に悩む東京のご家庭に向けて。"
+      },
+      "vsJapanContext": {
+        "en": "Connects with the performance-readiness and mental discipline traditions in Japanese juku like SAPIX and Kawaijuku, offering a neuroscientific basis for pre-exam routines.",
+        "ja": "SAPIXや河合塾などの進学塾が重視する受験生のメンタル管理やコンディショニングに、脳科学的な裏付けを与える視点となります。"
+      },
+      "tokyoNote": {
+        "en": "While the study originates in Western labs, its takeaway aligns with the practical mindfulness already valued in Japanese study culture, offering a low-cost mental reset for busy students.",
+        "ja": "海外の基礎研究でありながら、日本の学習文化にある「心身を整えて臨む」という姿勢と自然に合致し、コストをかけずに日常に取り入れられる点に実用性があります。"
+      }
+    },
+    "source": {
+      "name": "ScienceDaily — Child Development",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm"
+    },
+    "sourceGuid": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+    "status": "published"
+  },
+  {
     "slug": "twenty-minutes-of-movement-puts-the-brain-on-notice",
     "category": "methods",
     "issue": "Vol. 07",
@@ -2786,8 +2890,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#F1D5BC"
+      "src": "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#F2D7BF"
     },
     "title": {
       "en": "The Silent Teacher: How Home Spaces Shape Learning",
@@ -6264,8 +6368,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#F2D7BF"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#F4DCC4"
     },
     "title": {
       "en": "Befriending Anxiety: Learning to Relate, Not Eradicate",
@@ -7292,8 +7396,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#F4DCC4"
+      "src": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D5C9E2"
     },
     "title": {
       "en": "The Aging Brain: Shifting from Details to Wisdom",
@@ -7396,8 +7500,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#C9E0CC"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#CFE3D2"
     },
     "title": {
       "en": "AI Tutors That 'See' Your Child's Handwritten Math",
@@ -7600,8 +7704,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D9CFE5"
+      "src": "https://images.unsplash.com/photo-1542621334-a254cf47733d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D8CDE3"
     },
     "title": {
       "en": "Youth Protein Shows Promise in Rejuvenating Brain Cells in Aging Mice",
@@ -7902,8 +8006,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CCE1CE"
+      "src": "https://images.unsplash.com/photo-1561089489-f13d5e730d72?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D2E4D5"
     },
     "title": {
       "en": "Making AI Tutors Transparent: A New Framework for Understanding Educational Dialogues",
@@ -8004,8 +8108,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#DCD2E7"
+      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D9CFE5"
     },
     "title": {
       "en": "Emotions: More Than Universal? How Culture Shapes What We Feel",
@@ -8098,108 +8202,6 @@
       "url": "https://psyche.co/videos/dont-reduce-emotions-to-biology-theyre-contingent-and-emergent"
     },
     "sourceGuid": "urn:id:9097",
-    "status": "published"
-  },
-  {
-    "slug": "yale-scientists-uncover-how-stress-hormones-fortify-emotional-memories",
-    "category": "research",
-    "issue": "Vol. 05",
-    "publishedAt": "2026-10-16T11:55:35.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://www.sciencedaily.com/images/1920/rainbow-color-brain-regions.webp",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Yale Scientists Uncover How Stress Hormones Fortify Emotional Memories",
-      "ja": "イェール大学が解明：ストレスホルモンが感情的記憶を強化する脳の仕組み"
-    },
-    "dek": {
-      "en": "A new discovery from Yale reveals the biological mechanism by which the stress hormone cortisol strengthens the brain's ability to form lasting memories of emotional experiences.",
-      "ja": "イェール大学の新たな研究は、ストレスホルモンであるコルチゾールが、感情を伴う経験をより強く、長く続く記憶として脳に刻み込む生物学的なメカニズムを明らかにしました。"
-    },
-    "author": {
-      "en": "WORLD STUDY TOKYO Editors",
-      "ja": "WORLD STUDY TOKYO 編集部"
-    },
-    "location": {
-      "en": "NEW HAVEN, CONNECTICUT",
-      "ja": "コネチカット州ニューヘイブン"
-    },
-    "tags": [
-      {
-        "en": "Memory",
-        "ja": "記憶"
-      },
-      {
-        "en": "Stress",
-        "ja": "ストレス"
-      },
-      {
-        "en": "Brain Science",
-        "ja": "脳科学"
-      },
-      {
-        "en": "Learning",
-        "ja": "学習"
-      }
-    ],
-    "body": {
-      "en": [
-        "Yale University scientists have recently identified a crucial mechanism through which the stress hormone cortisol aids the brain in converting emotional experiences into more robust and enduring memories. This discovery, announced in October 2026, sheds light on the complex interplay between our emotional states and our capacity to remember, offering a biological explanation for why certain moments, particularly those charged with strong feelings, become so difficult to forget.",
-        "The research indicates that cortisol, often associated with the body's 'fight or flight' response, doesn't just impact immediate stress reactions but actively reshapes the communication pathways within the brain's networks responsible for both emotion and memory. This reorganization of neural connections is what allows the brain to prioritize and solidify memories tied to significant emotional events, whether those emotions are positive or negative.",
-        "Understanding this process is vital for several reasons. It helps explain phenomena ranging from the vivid recall of traumatic events to the deep embedding of joyful milestones. For learners, it suggests that the emotional context of an experience can profoundly influence how well information is retained. This isn't to say stress is always beneficial for learning, but rather that emotion acts as a powerful amplifier for memory formation.",
-        "> \"The discovery reveals that stress can reshape communication between brain networks involved in emotion and memory, potentially explaining why certain moments are so difficult to forget.\"",
-        "The implications extend beyond basic memory formation. For instance, in fields like psychology and education, this finding could inform new approaches to understanding and treating conditions where unwanted memories persist, such as post-traumatic stress. Conversely, it might also guide strategies for enhancing the recall of important information by carefully considering the emotional engagement during the learning process.",
-        "While the study primarily focuses on the underlying biological mechanisms, it opens doors for future research into how this natural process can be modulated. The challenge will be to explore how these insights can be applied constructively in learning environments or therapeutic settings, ensuring that the benefits of enhanced memory come without the detrimental effects of excessive or prolonged stress."
-      ],
-      "ja": [
-        "イェール大学の研究者たちが、ストレスホルモンであるコルチゾールが、感情を伴う経験をより強く、長く続く記憶へと変換する脳のメカニズムを解明しました。2026年10月に発表されたこの発見は、私たちの感情状態と記憶能力の間の複雑な相互作用に光を当て、なぜ特定の瞬間、特に強い感情が伴う出来事が忘れがたいものとなるのかについて、生物学的な説明を与えています。",
-        "この研究によると、体の「闘争か逃走か」反応と関連付けられることが多いコルチゾールは、単に即時のストレス反応に影響を与えるだけでなく、感情と記憶の両方に関わる脳の神経ネットワーク間のコミュニケーション経路を積極的に再構築することが示されました。この神経接続の再編成こそが、脳が重要な感情的出来事に関連する記憶（それが肯定的であろうと否定的であろうと）を優先し、定着させることを可能にしているのです。",
-        "このプロセスを理解することは、いくつかの理由から非常に重要です。トラウマ的な出来事の鮮明な記憶から、喜ばしい節目が深く心に刻まれる現象まで、幅広い事象を説明する助けとなります。学習者にとっては、経験の感情的文脈が情報の保持度合いに大きく影響することを示唆しています。これは、ストレスが常に学習に有益であるという意味ではなく、むしろ感情が記憶形成の強力な増幅器として機能することを示唆しています。",
-        "「この発見は、ストレスが感情と記憶に関わる脳のネットワーク間のコミュニケーションを再構築し、なぜ特定の瞬間が忘れがたいものとなるのかを説明する可能性を秘めている。」",
-        "その示唆は単なる記憶形成にとどまりません。例えば、心理学や教育の分野では、この発見は、心的外傷後ストレスのような、望ましくない記憶が持続する状態の理解と治療に対する新しいアプローチを形成する可能性があります。逆に、学習プロセス中の感情的関与を慎重に考慮することで、重要な情報の想起能力を高める戦略を導く可能性も秘めています。",
-        "この研究は主に基礎的な生物学的メカニズムに焦点を当てていますが、この自然なプロセスをどのように調整できるかについての将来の研究への扉を開くものです。課題は、過度または長期的なストレスの悪影響なしに、記憶力向上の恩恵を得るために、これらの知見を学習環境や治療現場でどのように建設的に応用できるかを探ることになるでしょう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This Yale discovery offers a fascinating look into the brain's fundamental wiring, showing how deeply emotions are intertwined with memory. For Tokyo parents, this means that the emotional atmosphere surrounding a child's learning experiences, whether at home, in school, or at a juku, is not merely a backdrop but an active participant in what they remember and how strongly they remember it. A calm, supportive environment might allow for more effective, less stressful encoding of information.",
-        "Looking ahead, this research could subtly influence how educational institutions approach curriculum design and assessment. For example, if high-stakes exams like the 中学受験 or 共通テスト inherently generate stress, understanding how that stress impacts memory could lead to a re-evaluation of teaching methods or even exam formats. International schools, with their emphasis on holistic development, might leverage this to further integrate social-emotional learning with academic rigor, ensuring positive emotional anchors for complex subjects.",
-        "The practical implications for Tokyo families are likely to unfold over a 5–10 year timeframe. While direct policy changes from MEXT might take longer, leading juku and private schools could begin to incorporate findings about emotional regulation and memory into their pedagogical strategies. This would be gated by further research on how to harness this mechanism beneficially without inducing counterproductive levels of stress.",
-        "In Japan, institutions like ベネッセ教育総合研究所 already conduct extensive research into learning and motivation, often touching on student anxiety. While not directly focused on cortisol's impact on memory, their work on creating engaging and supportive learning environments aligns with the spirit of this Yale finding. Similarly, some progressive international schools in Tokyo already prioritize student well-being and emotional resilience, implicitly acknowledging the link between emotional state and learning outcomes."
-      ],
-      "ja": [
-        "イェール大学のこの発見は、感情と記憶がいかに深く結びついているかという脳の根本的な仕組みを興味深く示しています。東京で子育てをするご家庭にとって、これは子どもたちの学習体験を取り巻く感情的な雰囲気、それが家庭であれ、学校であれ、塾であれ、単なる背景ではなく、彼らが何を、どれだけ強く記憶するかに積極的に関与していることを意味します。穏やかで協力的な環境は、より効果的でストレスの少ない情報定着を可能にするかもしれません。",
-        "将来的に見れば、この研究は教育機関がカリキュラム設計や評価アプローチをどのように考えるかに微妙な影響を与える可能性があります。例えば、中学受験や共通テストのような高負荷な試験が本質的にストレスを生むのであれば、そのストレスが記憶にどう影響するかを理解することで、指導方法や試験形式そのものの再評価につながるかもしれません。ホリスティックな発達を重視するインターナショナルスクールは、社会情緒的学習と学術的な厳しさをさらに統合し、複雑な科目にポジティブな感情的アンカーを確保するために、この知見を活用する可能性があります。",
-        "東京のご家庭への具体的な影響は、今後5年から10年かけて徐々に現れるでしょう。文部科学省からの直接的な政策変更には時間がかかるかもしれませんが、大手学習塾や私立学校は、感情調整と記憶に関する知見を教育戦略に取り入れ始める可能性があります。ただし、これは逆効果なレベルのストレスを誘発することなく、このメカニズムを有益に活用する方法に関するさらなる研究によって左右されるでしょう。",
-        "日本では、ベネッセ教育総合研究所のような機関が、学習とモチベーションに関する広範な研究を既に実施しており、しばしば生徒の不安についても触れています。コルチゾールの記憶への影響に直接焦点を当てているわけではありませんが、魅力的で支援的な学習環境を創出する彼らの取り組みは、このイェール大学の発見の精神と一致しています。同様に、東京の一部の先進的なインターナショナルスクールは、生徒のウェルビーイングと感情的な回復力を優先しており、感情状態と学習成果の間のつながりを暗黙のうちに認識しています。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Stress hormone strengthens emotional memories.",
-        "ja": "ストレスホルモンが感情的記憶を強化する仕組み。"
-      },
-      "whoForWhat": {
-        "en": "For Tokyo families curious about how emotions shape learning and memory, this research offers insights into why some experiences are unforgettable.",
-        "ja": "感情が学びと記憶にどう影響するかに関心のある東京のご家庭へ、忘れがたい経験が脳に刻まれるメカニズムを解き明かす研究です。"
-      },
-      "vsJapanContext": {
-        "en": "While not directly tied to specific Japanese curriculum, this finding could inform discussions within MEXT and major juku about managing student stress during high-stakes preparation.",
-        "ja": "文部科学省や大手学習塾での学習ストレス管理に関する議論に影響を与える可能性があり、感情と記憶の関連性に新たな視点を提供します。"
-      },
-      "tokyoNote": {
-        "en": "This research highlights the deep link between emotion and memory. For Tokyo parents, it underscores the importance of not just academic content, but also the emotional environment in which learning takes place, especially in high-pressure settings.",
-        "ja": "感情と記憶の深いつながりを示すこの研究は、東京の保護者にとって、学力だけでなく、学びの場の感情的な環境がいかに重要かを改めて教えてくれます。特に受験のような高負荷な状況で、感情が記憶に与える影響は計り知れません。"
-      }
-    },
-    "source": {
-      "name": "ScienceDaily — Child Development",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261014015517.htm"
-    },
-    "sourceGuid": "https://www.sciencedaily.com/releases/2026/10/261014015517.htm",
     "status": "published"
   }
 ]
