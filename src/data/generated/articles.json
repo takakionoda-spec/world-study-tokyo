@@ -1,5 +1,109 @@
 [
   {
+    "slug": "how-a-newly-found-brain-circuit-changes-how-we-think-about-kids-exercise-and-sta",
+    "category": "research",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-04T03:19:50.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://www.sciencedaily.com/images/1920/neuroscience-brain-connections-signal-processing.webp",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "How a Newly Found Brain Circuit Changes How We Think About Kids, Exercise, and Stamina",
+      "ja": "子どもの体力と脳のつながり：運動の効果を高める「脳の回路」を発見した最新研究"
+    },
+    "dek": {
+      "en": "Researchers have identified a brain circuit that directly modulates endurance gains from physical training, offering a fresh lens on how children build stamina.",
+      "ja": "身体を鍛えるとき、実は脳が隠れたエンジンとして働いていることが新しい研究で分かりました。子どもの持久力や運動習慣を考えるヒントになります。"
+    },
+    "author": {
+      "en": "WORLD STUDY TOKYO Editors",
+      "ja": "WORLD STUDY TOKYO 編集部"
+    },
+    "location": {
+      "en": "December 4, 2026",
+      "ja": "2026年12月4日"
+    },
+    "tags": [
+      {
+        "en": "Child Development",
+        "ja": "子どもの発達"
+      },
+      {
+        "en": "Neuroscience",
+        "ja": "神経科学"
+      },
+      {
+        "en": "Physical Education",
+        "ja": "体育・運動"
+      },
+      {
+        "en": "Learning Methods",
+        "ja": "学習法"
+      }
+    ],
+    "body": {
+      "en": [
+        "A team of researchers has identified a specific neural circuit in the brain that appears to act as the hidden engine behind how the body builds physical endurance through exercise. Published in early December 2026, the study demonstrates that when this particular brain circuit is artificially stimulated during physical training, the endurance benefits of the workout are significantly enhanced. Conversely, silencing the circuit prevents any further gains in stamina, regardless of how much physical training the subject undergoes.",
+        "The finding shifts how scientists view the relationship between the central nervous system and physical conditioning. For decades, endurance has been treated primarily as a peripheral muscular and cardiovascular adaptation — a matter of lung capacity, muscle fiber types, and efficient oxygen delivery. This new work suggests that the brain does not merely command the body to move, but actively gates the physiological remodeling that physical training triggers in muscles and organs.",
+        "> \"Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while silencing it prevented further endurance gains.\"",
+        "The study relied on controlled animal models to isolate the precise neural pathways involved, examining how brain activity correlates with metabolic and muscular changes over weeks of structured exertion. While the research was conducted in a laboratory setting rather than with human children or athletes, the identification of a dedicated circuit opens up new questions about individual differences in stamina, fatigue resistance, and why some children adapt rapidly to sports training while others struggle to build endurance.",
+        "For parents and educators, the takeaway is not about hacking neurobiology at home, but about appreciating the deep interplay between mental focus and physical exertion. Physical education and unstructured play have long been valued for motor skill development and mental breaks, but this research underscores that the brain is an active participant in physical adaptation, not just a passive beneficiary.",
+        "As researchers work to determine whether similar pathways operate in humans, the findings invite a broader conversation about how modern lifestyles — marked by prolonged sitting and reduced physical activity — might influence not only muscle strength, but the neural circuitry that allows physical training to take root in the first place."
+      ],
+      "ja": [
+        "2026年12月初旬、研究チームが運動による持久力の向上を裏でコントロールしている特定の「脳の回路」を発見したと発表しました。この研究では、身体トレーニングを行う際にその神経回路を活性化させると運動の効果が大きく高まり、逆に回路を働かせないようにするとどれだけトレーニングを積んでも持久力が向上しなくなることが示されています。",
+        "これまでのスポーツ科学や運動生理学では、持久力の向上はもっぱら心肺機能や筋肉の繊維といった末梢の器官の変化として捉えられてきました。しかし今回の成果は、脳が単に体に動くよう指令を出しているだけでなく、トレーニングによって筋肉や臓器がどのように変化・適応するかそのものをも左右している可能性を示しています。",
+        "> 「特定の脳回路を活性化させると運動のメリットが高まり、それを止めると持久力の伸びが完全にストップした」",
+        "研究は動物実験を通じて神経経路を特定し、数週間にわたる運動の記録と脳活動の相関を詳細に分析したものです。直ちに人間の子どもやアスリートにそのまま当てはめることはできませんが、「なぜ同じように運動しても持久力がつきやすい子とそうでない子がいるのか」という問いに対して、神経科学的なアプローチからの新しい視点を提供しています。",
+        "日々の家庭生活や学校での体育の時間を思い浮かべるとき、この発見は「メンタルと肉体は切り離せない」という当たり前の事実を科学的な言葉で裏付けています。子どもたちが外で思い切り走り回ったり、スポーツに打ち込んだりすることは、単に筋肉を鍛えるだけでなく、脳のシステム全体を健やかに育てる営みであると言えます。",
+        "今後、人間における同様の神経メカニズムの解明が進むにつれて、子どもの運動指導や、日常の活動量が心身の発達に与える影響についての理解がさらに深まっていくことが期待されます。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "At first glance, a discovery about neural circuits and endurance sounds far removed from the daily concerns of a Tokyo family navigating school commutes and juku (after-school cram schools) schedules. Yet the core finding — that the brain actively mediates the benefits of physical training — touches on a quiet tension in many Tokyo households: how to balance rigorous academic preparation with adequate physical health.",
+        "In Tokyo, children often transition from long hours sitting at desks in school to additional hours at juku like SAPIX or Yotsuya Otsuka, leaving a narrow window for physical activity. When parents worry about whether their child's limited time for sports or club activities (bukatsu) is 'enough,' the traditional reassurance has been focused purely on cardiovascular health or stress relief. This research suggests that physical activity is also a form of neurological priming.",
+        "Within the next 3 to 5 years, as sports science increasingly informs physical education curricula and youth athletic training programmes in Japan, we may see a shift in how Tokyo's private schools and sports academies approach training load. Instead of simply increasing repetition or training hours, coaches and educators will likely focus on engagement, mental alertness, and the quality of attention during physical exercise.",
+        "Institutions such as the University of Tsukuba's附属学校 (affiliated schools) and progressive international schools in Tokyo are well-positioned to integrate these insights into their holistic health curricula. For the average family, the practical reminder is simple: movement is not a distraction from learning, but an essential partner to it — one that helps the developing brain lock in the physical and mental resilience children need to thrive.",
+        "Ultimately, viewing exercise as a brain-body partnership rather than mere physical exhaustion offers a reassuring rationale for protecting time to play and move, even in the busiest Tokyo schedules."
+      ],
+      "ja": [
+        "神経回路と持久力の関係についての最新研究は、学校の通学や塾通いに追われる東京の家庭の日常から遠く離れた話に聞こえるかもしれません。しかし、「脳が運動の効果そのものをコントロールしている」という発見は、日本の家庭が常に抱えている「勉強と運動のバランスをどう取るか」という切実な悩みと深く結びついています。",
+        "東京の子どもたちは、日中は学校の机に向かい、放課後はSAPIXや四谷大塚などの進学塾に通うことが多く、体を動かす時間はどうしても限られがちです。保護者が「部活や外遊びの時間が足りないのではないか」と気をもむとき、これまでは単に体力の維持やリフレッシュという観点が中心でした。しかし今回の研究は、運動が子どもの脳のシステムそのものを健やかに保つために不可欠であることを示しています。",
+        "今後3〜5年の間に、日本のスポーツ科学や学校体育の現場、さらにはジュニア向けのスポーツ指導においても、こうした知見が徐々に取り入れられていくと予想されます。単に練習量を増やすのではなく、運動中の集中力や脳の働きをいかに引き出すかというアプローチが重視されるようになるでしょう。",
+        "筑波大学附属学校や都内の私立校、あるいはインターナショナルスクールなどでは、すでに独自のウェルネス教育や体育指導が行われており、こうした脳と身体の科学的な結びつきを意識したプログラムへの移行が進む可能性があります。塾のスケジュールに追われる日々であっても、体を動かす時間を削るのではなく、学びの土台を支える不可欠な要素として位置づける視点を持つことが大切です。",
+        "運動を単なる体力作りのための苦行ではなく、脳を育てるパートナーとして捉え直すことで、多忙な東京の子育て環境の中でも、子どもたちの健やかな成長を守るための確かな理由が見えてきます。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "The brain is the hidden engine behind physical endurance.",
+        "ja": "持久力を高める隠れたエンジンは「脳」にある。"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo family balancing juku schedules and school club activities, wondering how physical exercise supports overall development.",
+        "ja": "塾通いや学校生活に忙しい中で、子どもの体力作りや運動の意義を見直したいと考える東京のご家庭へ。"
+      },
+      "vsJapanContext": {
+        "en": "Connects to how MEXT and Japanese schools structure physical education (taiiku) and club activities (bukatsu) in an increasingly sedentary student population.",
+        "ja": "文部科学省が推進する学校体育や、私立中高・公立校における部活動のあり方、運動部と学習の両立をめぐる議論に通じる視点です。"
+      },
+      "tokyoNote": {
+        "en": "While Japanese juku culture prioritizes desk hours, Tokyo schools with strong sports traditions can leverage brain-body research to optimize training efficiency.",
+        "ja": "机に向かう時間が長くなりがちな東京の学習環境において、運動が単なる気晴らしではなく脳の機能を高める鍵であるという視点は、部活や習い事の価値を再定義します。"
+      }
+    },
+    "source": {
+      "name": "ScienceDaily — Child Development",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm"
+    },
+    "sourceGuid": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+    "status": "published"
+  },
+  {
     "slug": "how-breathing-shapes-brainwaves-and-memory",
     "category": "methods",
     "issue": "Vol. 07",
@@ -6266,8 +6370,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#F4DEC6"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C8DFCB"
     },
     "title": {
       "en": "AI Tutor Interactions Offer Subtle Clues to Student Performance, Especially for Struggling Learners",
@@ -7396,8 +7500,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D5C9E2"
+      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D9CFE5"
     },
     "title": {
       "en": "The Aging Brain: Shifting from Details to Wisdom",
@@ -7500,8 +7604,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CFE3D2"
+      "src": "https://images.unsplash.com/photo-1573164713619-24c711fe7878?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C4DDC6"
     },
     "title": {
       "en": "AI Tutors That 'See' Your Child's Handwritten Math",
@@ -8006,8 +8110,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1561089489-f13d5e730d72?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D2E4D5"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C8DFCB"
     },
     "title": {
       "en": "Making AI Tutors Transparent: A New Framework for Understanding Educational Dialogues",
@@ -8098,110 +8202,6 @@
       "url": "http://arxiv.org/abs/2609.27043v2"
     },
     "sourceGuid": "http://arxiv.org/abs/2609.27043v2",
-    "status": "published"
-  },
-  {
-    "slug": "emotions-more-than-universal-how-culture-shapes-what-we-feel",
-    "category": "research",
-    "issue": "Vol. 05",
-    "publishedAt": "2026-10-16T10:01:00.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D9CFE5"
-    },
-    "title": {
-      "en": "Emotions: More Than Universal? How Culture Shapes What We Feel",
-      "ja": "感情の普遍性：文化が「感じる」をどう形作るか"
-    },
-    "dek": {
-      "en": "Recent psychological insights challenge the long-held belief that emotions are universally expressed, highlighting the profound role of culture in shaping our inner lives and outward expressions.",
-      "ja": "感情は普遍的なものという長年の信念が、近年の心理学研究によって見直されています。文化が私たちの内面や表現に深く影響を与えることが示されています。"
-    },
-    "author": {
-      "en": "WORLD STUDY TOKYO Editors",
-      "ja": "WORLD STUDY TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, October 16, 2026",
-      "ja": "東京, 2026年10月16日"
-    },
-    "tags": [
-      {
-        "en": "emotional development",
-        "ja": "感情の発達"
-      },
-      {
-        "en": "cultural psychology",
-        "ja": "文化心理学"
-      },
-      {
-        "en": "social-emotional learning",
-        "ja": "社会情動的学習"
-      },
-      {
-        "en": "cross-cultural communication",
-        "ja": "異文化コミュニケーション"
-      }
-    ],
-    "body": {
-      "en": [
-        "For generations, psychology assumed that fundamental emotions like joy, sadness, anger, and fear were universal, expressed and understood similarly across all cultures. This perspective, often rooted in Western scientific traditions, suggested that emotions were hardwired biological responses. However, recent (or historically significant) psychological research has begun to critically re-examine this assumption, revealing a more nuanced understanding of how our inner emotional worlds are constructed.",
-        "The idea of universal emotions gained prominence through influential figures who posited that certain facial expressions were innate and recognizable by anyone, anywhere. This view, while seemingly intuitive, often led to ethnocentric interpretations, where Western models of emotional expression were considered the standard against which other cultures were measured. Such an approach, implicitly or explicitly, carried colonial undertones by diminishing the unique emotional landscapes of non-Western societies.",
-        "A significant shift in understanding has come from studies that highlight the profound influence of culture, language, and social context on emotion. Rather than being purely biological, emotions are now increasingly seen as constructed experiences, shaped by the categories and meanings a particular culture provides. For instance, some cultures may have words for emotions that do not exist in others, or they may categorize similar feelings in entirely different ways.",
-        "> Are our emotions universal? How two landmark studies upended our view of emotions – and challenged colonial stereotypes.",
-        "This perspective suggests that children don't just 'have' emotions; they learn to perceive, categorize, and express them within their specific cultural environment. The way a child learns to identify 'anger' or 'sadness' is influenced by the language they speak, the social norms of their community, and the emotional 'scripts' they observe in their family and broader society. This challenges the notion that a single, universal emotional lexicon applies to everyone.",
-        "The implications of this evolving understanding are far-reaching. It encourages a more inclusive and less judgmental approach to human behavior, particularly in cross-cultural interactions. For educators and parents, it underscores the importance of fostering emotional literacy that acknowledges and respects cultural diversity, moving beyond a one-size-fits-all model of emotional intelligence. It also prompts us to consider how our own cultural background shapes our interpretation of others' feelings, especially in diverse classroom settings or international environments.",
-        "This ongoing debate in psychology continues to reshape our view of human nature. While certain physiological responses might be universal, the subjective experience and social expression of emotion appear to be deeply interwoven with our cultural identities. Future research will likely explore the precise mechanisms through which culture molds our emotional lives, from neural pathways to social learning, offering richer insights into what it truly means to feel."
-      ],
-      "ja": [
-        "喜び、悲しみ、怒り、恐れといった基本的な感情は、どの文化においても普遍的に表現され、理解されるものだと、心理学では長らく考えられてきました。この見方は、欧米の科学的伝統に根ざしており、感情は生物学的にプログラムされた反応であると示唆していました。しかし、近年の（あるいは歴史的に重要な）心理学研究は、この前提を批判的に見直し、私たちの内面的な感情世界がどのように構築されるかについて、より繊細な理解を明らかにしています。",
-        "普遍的な感情という考え方は、特定の顔の表情が先天的なものであり、誰でもどこでも認識できるという影響力のある考え方を通じて広まりました。この見方は一見直感的ですが、しばしば民族中心的な解釈につながり、欧米の感情表現モデルが他の文化を測る基準とされてきました。このようなアプローチは、暗黙のうちに、あるいは明示的に、非欧米社会の独自の感情風景を軽視することで、植民地主義的なニュアンスを帯びていました。",
-        "理解における大きな転換は、感情に対する文化、言語、社会的な文脈の深い影響を強調する研究から生まれました。感情は純粋に生物学的なものではなく、特定の文化が提供するカテゴリーや意味によって形作られる構築された経験であると、現在ではますます見なされています。例えば、ある文化には存在するが他の文化にはない感情を表す言葉があったり、似たような感情を全く異なる方法で分類したりすることがあります。",
-        "> 私たちの感情は普遍的なものなのか？ 2つの画期的な研究が、感情に対する私たちの見方をいかに覆し、植民地主義的なステレオタイプに挑戦したか。",
-        "この視点は、子どもたちは単に感情を「持っている」のではなく、それぞれの文化環境の中で感情を知覚し、分類し、表現することを学ぶと示唆しています。子どもが「怒り」や「悲しみ」を識別する方法は、話す言語、コミュニティの社会規範、そして家族やより広い社会で観察する感情の「脚本」によって影響されます。これは、単一の普遍的な感情語彙がすべての人に当てはまるという考え方に異議を唱えるものです。",
-        "この進化する理解がもたらす影響は広範です。特に異文化間の交流において、人間の行動に対するより包括的で批判的でないアプローチを促します。教育者や保護者にとっては、画一的な感情的知性のモデルを超え、文化的多様性を認識し尊重する感情的リテラシーを育むことの重要性を強調します。また、多様な教室環境や国際的な環境において、私たち自身の文化的背景が他者の感情の解釈をどのように形作っているかを考えるきっかけにもなります。",
-        "心理学におけるこの継続的な議論は、人間の本性に対する私たちの見方を再構築し続けています。特定の生理学的反応は普遍的かもしれませんが、感情の主観的な経験と社会的表現は、私たちの文化的アイデンティティと深く絡み合っているようです。今後の研究では、神経経路から社会学習に至るまで、文化が私たちの感情生活をどのように形成するのかという正確なメカニズムが探求され、感じるということの真の意味について、より豊かな洞察が得られるでしょう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This research reminds us that emotions are not just innate reactions but are deeply shaped by our cultural lens. For Tokyo families, this means recognizing that while a child's basic feelings are universal, how they learn to express and understand those feelings is profoundly influenced by the social norms and language of Japan. Think of how a child might learn to express frustration differently in a Japanese preschool, where group harmony is often emphasized, compared to an international setting where individual expression might be more openly encouraged.",
-        "The plausible future impact for Tokyo families lies in several domains. Firstly, it could influence how social-emotional learning (SEL) is integrated into the curriculum, both in domestic and international schools, moving towards a more culturally sensitive approach. Secondly, for families considering overseas universities, understanding that emotional expression varies can be crucial in admissions interviews (総合型選抜) or when navigating new social environments. Lastly, it might reshape how parents interpret their child's emotional cues, encouraging them to look beyond universal assumptions and consider the unique cultural context.",
-        "In terms of timeframe, this shift in understanding is already present in many international schools in Tokyo, where a diverse student body necessitates cultural sensitivity in emotional education. For domestic schools and juku, a broader integration into the curriculum (学習指導要領) or teaching practices would likely take 3-5 years, gated by MEXT policy revisions or the adoption of new pedagogical approaches by major educational publishers and institutions.",
-        "In Japan, the concept of '察する' (sassuru – intuitively understanding others' feelings without explicit words) and the emphasis on '和' (wa – harmony) in communication already highlight a culturally specific approach to emotions. While not a direct counterpart to this specific research, institutions like the Benesse Educational Research Institute (ベネッセ教育総合研究所) often explore child development within the Japanese context, including social skills and emotional regulation. This global research offers a valuable lens through which to further examine and appreciate these uniquely Japanese emotional landscapes."
-      ],
-      "ja": [
-        "感情は単なる先天的な反応ではなく、文化的なレンズを通して深く形作られるものだということを、この研究は改めて教えてくれます。東京で子育てをするご家庭にとって、これは子どもの基本的な感情は普遍的である一方で、それらの感情をどのように表現し、理解するかは、日本の社会規範や言語によって深く影響されることを意味します。例えば、集団の調和が重視される日本の保育園と、個人の表現がより奨励されるインターナショナルスクールとでは、子どもが不満を表明する方法が異なるかもしれません。",
-        "東京のご家庭にとっての具体的な将来的な影響は、いくつかの領域に及びます。まず、国内学校とインターナショナルスクールの両方で、社会情動的学習（SEL）がカリキュラムにどのように組み込まれるかに影響を与え、より文化的に配慮したアプローチへと移行する可能性があります。次に、海外大学を検討しているご家庭にとって、感情表現が文化によって異なることを理解することは、入学面接（総合型選抜）や新しい社会環境に適応する上で非常に重要になるでしょう。最後に、親が子どもの感情的な合図を解釈する方法を再構築し、普遍的な前提を超えて、独自の文化的文脈を考慮するよう促すかもしれません。",
-        "この理解の転換は、東京の多くのインターナショナルスクールでは既に今日から実践されています。多様な生徒が共存するため、感情教育における文化的配慮が不可欠だからです。国内の学校や塾においては、カリキュラム（学習指導要領）や指導法へのより広範な統合には、文部科学省の政策改定や主要な教育出版社や機関による新しい教育アプローチの採用がボトルネックとなり、3年から5年程度の時間軸で進む可能性が考えられます。",
-        "日本には、言葉にしなくても相手の気持ちを「察する」という概念や、コミュニケーションにおける「和」の重視など、感情に対する文化的に特有のアプローチが既に存在します。この研究は、直接的な日本版の比較研究ではありませんが、ベネッセ教育総合研究所などが日本の文脈における子どもの発達、特に社会性や感情調整について探求していることと関連付けられます。今回のグローバルな研究は、これらの日本独自の感情の風景をさらに深く考察し、評価するための貴重な視点を提供してくれるでしょう。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Emotions are not just universal; culture shapes how we feel and show them.",
-        "ja": "感情は普遍的か？文化が「感じる」を形作る。"
-      },
-      "whoForWhat": {
-        "en": "For Tokyo families with children in diverse educational settings, this insight helps understand how cultural background influences emotional expression and social-emotional learning, especially when navigating cross-cultural communication.",
-        "ja": "多様な教育環境にいるお子さまを持つ東京のご家庭にとって、文化が感情表現や社会情動的学習にどう影響するかを理解し、異文化コミュニケーションのヒントを得られます。"
-      },
-      "vsJapanContext": {
-        "en": "This research challenges a universalist view of emotions, resonating with Japan's cultural emphasis on nuanced emotional expression like 'sassuru' (察する), which highlights how local context can shape emotional understanding more than a global standard.",
-        "ja": "感情の普遍性に疑問を呈するこの研究は、日本の「察する」文化における感情表現の機微と共鳴し、グローバルな基準よりも地域固有の文脈が感情理解をいかに形作るかを示唆します。"
-      },
-      "tokyoNote": {
-        "en": "Tokyo parents often encounter diverse emotional expressions in international schools or when children engage with global media. This research suggests that understanding cultural nuances in emotions is not just polite but essential for genuine connection and effective social-emotional development, rather than assuming a single emotional rulebook applies everywhere.",
-        "ja": "東京の保護者は、インターナショナルスクールやグローバルなメディアを通じて、多様な感情表現に触れる機会が多いでしょう。この研究は、感情における文化的機微の理解が、単なる礼儀ではなく、真のつながりと効果的な社会情動的発達に不可欠であることを示唆しています。どこでも単一の感情のルールブックが適用されると仮定するのではなく、文化の多様性を知ることが重要です。"
-      }
-    },
-    "source": {
-      "name": "Psyche",
-      "url": "https://psyche.co/videos/dont-reduce-emotions-to-biology-theyre-contingent-and-emergent"
-    },
-    "sourceGuid": "urn:id:9097",
     "status": "published"
   }
 ]
