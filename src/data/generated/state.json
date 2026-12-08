@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+    "tag:theconversation.com,2011:article/295233",
     "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
     "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
     "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
@@ -341,7 +343,7 @@
     "urn:id:8909",
     "tag:theconversation.com,2011:article/284069"
   ],
-  "lastRunAt": "2026-12-07T01:55:57.716Z",
-  "lastSuccessAt": "2026-12-07T01:55:57.716Z",
-  "totalRuns": 182
+  "lastRunAt": "2026-12-08T06:46:57.221Z",
+  "lastSuccessAt": "2026-12-08T06:46:57.221Z",
+  "totalRuns": 183
 }
