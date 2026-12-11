@@ -1,5 +1,9 @@
 {
   "seen": [
+    "http://arxiv.org/abs/2612.14109v1",
+    "https://hechingerreport.org/?p=119526",
+    "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+    "tag:theconversation.com,2011:article/298740",
     "http://arxiv.org/abs/2610.12125v2",
     "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
     "tag:theconversation.com,2011:article/297783",
@@ -349,7 +353,7 @@
     "urn:id:8909",
     "tag:theconversation.com,2011:article/284069"
   ],
-  "lastRunAt": "2026-12-10T08:52:59.366Z",
-  "lastSuccessAt": "2026-12-10T08:52:59.366Z",
-  "totalRuns": 185
+  "lastRunAt": "2026-12-11T10:21:38.162Z",
+  "lastSuccessAt": "2026-12-11T10:21:38.162Z",
+  "totalRuns": 186
 }
