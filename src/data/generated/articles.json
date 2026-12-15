@@ -1,5 +1,217 @@
 [
   {
+    "slug": "daylight-habits-before-bedtime-how-morning-light-shapes-child-sleep",
+    "category": "early-childhood",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-14T13:10:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://www.sciencedaily.com/images/1920/woman-quality-sleep.webp",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Daylight Habits Before Bedtime: How Morning Light Shapes Child Sleep",
+      "ja": "夜の睡眠の質は「日中の光」で決まる：東京の家庭でできる生活リズムの整え方"
+    },
+    "dek": {
+      "en": "New research shows that daytime light exposure and consistent routines dictate restorative sleep, offering a simple antidote to modern indoor habits.",
+      "ja": "日中の明るい光と規則正しい生活リズムが睡眠の質を大きく左右するという研究が発表されました。現代の室内生活を見直すヒントを探ります。"
+    },
+    "author": {
+      "en": "WORLD STUDY TOKYO Editors",
+      "ja": "WORLD STUDY TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Child Development",
+        "ja": "子どもの発達"
+      },
+      {
+        "en": "Sleep Science",
+        "ja": "睡眠科学"
+      },
+      {
+        "en": "Parenting",
+        "ja": "子育て"
+      },
+      {
+        "en": "Tokyo Family",
+        "ja": "東京の家庭"
+      }
+    ],
+    "body": {
+      "en": [
+        "A recent study published in the child development research community highlights a surprisingly straightforward determinant of nighttime rest: the amount and consistency of light exposure a person receives long before bedtime. Researchers examining modern indoor habits found that daytime patterns significantly shape circadian rhythms, dictating not just when we fall asleep, but how deeply we rest.",
+        "The analysis revealed two distinct physiological responses to light. Individuals who encountered brighter illumination during daytime hours tended to fall asleep earlier, while those who maintained a consistent light routine throughout the week experienced demonstrably deeper, more restorative sleep stages. The findings suggest that contemporary reliance on dim, static indoor lighting may inadvertently disrupt the body's biological clock.",
+        "This mechanism relies on the synchronization of our internal pacemaker with the natural solar cycle. When children or adults spend their days in low-lux indoor environments, the brain fails to receive the strong biochemical contrast it needs between day and night. Melatonin production shifts, making nighttime sleep fragmented and light routines harder to stabilize.",
+        "## The daytime foundation of rest",
+        "> 'Getting more bright light during the day could be a surprisingly simple way to improve sleep at night.'",
+        "For families balancing busy schedules, the takeaway is less about enforcing rigid bedtime rules and more about shifting focus to morning and afternoon routines. A walk to school under natural sunlight or spending time near a south-facing window during breakfast acts as a powerful anchor for the child's nervous system.",
+        "As modern urban living increasingly confines children to artificially lit classrooms and cram schools, understanding this biological requirement becomes essential. While technological solutions like blue-light filters on tablets receive much attention, this research suggests the most effective adjustment is simply stepping outside into the daylight."
+      ],
+      "ja": [
+        "子どもの発達や睡眠に関する近年の研究から、夜の睡眠の質は就寝前の儀式だけでなく、日中の光の浴び方によって大きく左右されることが明らかになりました。現代の室内中心の生活習慣が、私たちの体に備わった本来の生体リズムを知らず知らずのうちに乱している可能性が指摘されています。",
+        "研究チームの分析によると、日中に十分な明るい光を浴びた人は比較的早い時間に入眠しやすくなり、さらに毎日一貫した光のルーティンを維持している人は、より深く回復力の高い睡眠を得られていることが分かりました。単に夜を暗くするだけでなく、日中の過ごし方が睡眠の深さを決める鍵になるということです。",
+        "この現象の背景には、私たちの体内時計が自然の光サイクルと連動している仕組みがあります。日中を薄暗い室内で過ごす時間が長くなると、脳が昼夜のコントラストを十分に認識できなくなり、夜間の睡眠ホルモンの分泌リズムが狂ってしまいます。その結果、睡眠が浅くなったり、寝付きが悪くなったりする原因が生まれます。",
+        "## 日中の光がもたらす体内時計へのアプローチ",
+        "> 「日中の明るい光を浴びることが、夜の睡眠を改善する驚くほどシンプルで効果的な方法となり得ます」",
+        "忙しい日常を送る家庭にとって、この研究が示す示唆は「夜の寝かしつけを厳しく管理する」ことではなく、「朝から昼にかけての光の環境を見直す」ことにあります。登校時に朝日をしっかり浴びたり、朝食の時間を窓際の明るい場所で過ごさせたりすることが、子どもの神経系を整える強力な土台となります。",
+        "高層ビルや住宅が並び、室内で過ごす時間が長くなりがちな都市部では、意識的に自然光を取り入れる工夫が欠かせません。タブレット端末のブルーライト対策ばかりに目を奪われがちですが、もっとも確実でシンプルなアプローチは、日中に外の光をしっかり身体に入れることなのかもしれません。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For families navigating dense urban environments, this research reframes how we think about sleep hygiene. Instead of policing screen time late at night, the focus shifts to how much natural daylight a child encounters between morning commutes and after-school juku sessions.",
+        "In Tokyo, where many children spend daylight hours in fluorescent-lit classrooms or windowless cram schools, the contrast between indoor and outdoor light is often muted. This dynamic can quietly undermine the restorative sleep required for growing bodies and minds.",
+        "Within the next 1 to 3 years, as pediatric sleep health gains visibility, we may see progressive international schools and progressive preschools in Tokyo incorporate morning outdoor time as an intentional part of their daily schedule, moving beyond traditional recess.",
+        "A domestic equivalent can be found in the philosophy of traditional nurseries and certain nature-focused early childhood programs in Japan, though mainstream juku and school routines rarely prioritize daylight exposure as a cognitive tool.",
+        "Ultimately, helping a child sleep better may start not with a bedtime story, but with opening the curtains wide at breakfast."
+      ],
+      "ja": [
+        "東京の住宅事情や過密なスケジュールの中で子育てに向き合うご家庭にとって、今回の研究は「睡眠の質は夜の過ごし方だけで決まるわけではない」という新しい視点を与えてくれます。夜遅くまでの塾通いや室内での学習が当たり前になる中、日中にどれだけ自然の光を浴びられているかという視点が抜け落ちがちです。",
+        "多くの子供たちが蛍光灯の光の下で一日を過ごし、窓のない教室やビルに囲まれて暮らす東京の環境では、体内時計を整えるための光のメリハリが失われやすくなります。これが慢性的な睡眠の浅さにつながっている可能性があります。",
+        "今後1〜3年のスパンで、子どもの睡眠健康への関心が高まるにつれ、都内のインターナショナルスクールや一部の先進的な幼児教室では、朝の屋外活動を意図的にカリキュラムに組み込む動きが広がるかもしれません。文部科学省の学習指導要領の枠組みの中で大改革が起きるわけではありませんが、各家庭の生活設計レベルでの意識変化はすでに始まっています。",
+        "日本国内では、自然保育を掲げる幼稚園や保育園が古くから同様の環境づくりを実践していますが、一般的な受験準備の文脈では、光の生理的効果よりも勉強時間の確保が優先されがちです。",
+        "子どもの夜の眠りを深くしたいとき、必要なのは新しい寝具や複雑なルーティンではなく、毎朝のカーテンを大きく開けることかもしれません。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Daylight exposure shapes sleep quality more than bedtime routines",
+        "ja": "夜の睡眠は日中の光の浴び方で決まる"
+      },
+      "whoForWhat": {
+        "en": "For Tokyo families with school-age children balancing dense juku schedules and indoor routines while trying to improve sleep quality.",
+        "ja": "塾通いや室内での学習が続き、子どもの睡眠の質や生活リズムに悩む東京の家庭に向けて。"
+      },
+      "vsJapanContext": {
+        "en": "Connects with the dense school and juku schedules typical in Tokyo, contrasting against the rigid curriculum frameworks of MEXT.",
+        "ja": "日本の過密な学校・塾スケジュールと、文科省のカリキュラムや都市型の室内生活を対比させて捉える視点です。"
+      },
+      "tokyoNote": {
+        "en": "Tokyo's windowless cram schools and indoor lifestyles make intentional daytime light exposure a conscious parenting choice rather than a given.",
+        "ja": "窓の少ない塾の教室や高層住宅が並ぶ東京の環境では、意識的に日中の光を取り入れる家庭の工夫が鍵となります。"
+      }
+    },
+    "source": {
+      "name": "ScienceDaily — Child Development",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm"
+    },
+    "sourceGuid": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+    "status": "published"
+  },
+  {
+    "slug": "beyond-numbers-why-language-comprehension-shapes-mathematical-success",
+    "category": "methods",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-14T02:02:12.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://www.sciencedaily.com/images/1920/sad-child-blackboard-math-problem.webp",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Beyond Numbers: Why Language Comprehension Shapes Mathematical Success",
+      "ja": "数式の前に「言葉」がある──算数嫌いの本当の原因と新しい認知研究"
+    },
+    "dek": {
+      "en": "New research shows that language skills and logical reasoning are stronger predictors of math ability than raw numerical processing.",
+      "ja": "算数のつまずきの背景には、計算力ではなく言葉の理解や論理的思考の不足があることが最新の認知研究で明らかになりました。"
+    },
+    "author": {
+      "en": "WORLD STUDY TOKYO Editors",
+      "ja": "WORLD STUDY TOKYO 編集部"
+    },
+    "location": {
+      "en": "December 14, 2026",
+      "ja": "2026年12月14日"
+    },
+    "tags": [
+      {
+        "en": "Cognitive Science",
+        "ja": "認知科学"
+      },
+      {
+        "en": "Math Education",
+        "ja": "算数教育"
+      },
+      {
+        "en": "Language Comprehension",
+        "ja": "言語理解"
+      },
+      {
+        "en": "Junior High Exams",
+        "ja": "中学受験"
+      }
+    ],
+    "body": {
+      "en": [
+        "Mathematical difficulty has long been diagnosed as a pure deficit in working with numbers, spatial reasoning, or numerical magnitude. A study published in December 2026 by researchers tracking cognitive development in school-aged children challenges this conventional view by demonstrating that language comprehension and logical reasoning sit at the very foundation of mathematical achievement.",
+        "The research team evaluated a diverse cohort of children over multiple academic terms, measuring not just arithmetic calculation speed but a wide spectrum of cognitive abilities, including vocabulary breadth, syntactic parsing, working memory (一時的に情報を記憶しながら処理する認知機能), and logical deduction. The data revealed a striking correlation: children who struggled with word problems and multi-step equations often possessed intact basic calculation skills but hit a wall when language and logical sequencing were required to frame the problem.",
+        "When a child stares blankly at a math test, parents and teachers commonly assume the stumbling block is a failure of multiplication tables or fraction rules. In reality, modern cognitive science suggests that much of school mathematics functions as a specialized form of reading comprehension.",
+        "> Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills.",
+        "This distinction matters because remedial tutoring often focuses on drill-and-practice calculation worksheets when the actual bottleneck lies in linguistic processing. If a student cannot parse the conditional clauses and relational phrases tucked inside a standard word problem, additional practice drills in arithmetic will do little to bridge the comprehension gap.",
+        "As schools and after-school tutoring systems rethink how they diagnose learning hurdles, the emphasis is shifting toward diagnostic assessments that isolate whether a math struggle originates in numerical intuition or in the linguistic scaffolding required to reason through complex text.",
+        "For families navigating after-school learning, this means that supporting a child's mathematical growth requires nurturing reading habits, rich vocabulary discussions at the dinner table, and logical argument games just as much as flashcard drills."
+      ],
+      "ja": [
+        "算数や数学のつまずきは、これまで「数字を扱う能力の不足」や「計算の苦手さ」が原因であると片付けられがちでした。しかし、子どもの認知発達を追跡した最新の研究により、計算能力そのものよりも、言語理解（言葉の意味や文構造を正確につかむ力）と論理的思考力が算数の成果を左右する最大の要因であることが明らかになりました。",
+        "研究チームは、学齢期の子どもたちを対象に、単純な計算スピードだけでなく、語彙の豊かさ、複雑な文の構造を読み解く力、作業記憶（ワークメモリ ── 情報の一時的な保持と処理を同時に行う脳の働き）、そして論理的推論に至るまで、幅広い認知機能を多角的に測定しました。その結果、文章題や複数のステップを要する方程式で苦戦する子どもの多くは、基礎的な計算力自体は備えているものの、文章に隠された条件や論理的な順序を整理する段階でつまずいていることが判明しました。",
+        "子どもが算数のテストの解答用紙を前にペンを止めているとき、保護者や指導者は九九の定着不足や分数計算のルールミスを疑いがちです。しかし認知科学の視点から見れば、学校で出題される算数の多くは、高度な読解力が試される一種の言語テストとしての側面を持っています。",
+        "> Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills.",
+        "このメカニズムの違いは、家庭学習や塾での指導方針に大きな示唆を与えます。計算の正答率だけに焦点を当てたドリルをいくら繰り返しても、問題文の条件関係や因果関係を読み解く linguistic processing（言語的処理）に原因がある場合、根本的な解決にはつながりません。",
+        "国内外の教育現場では、子どもがつまずいた際の原因を正確に切り分ける試みが始まっています。算数の成績が伸び悩むとき、それが数の感覚の不足によるものか、それとも文章を構造化して理解する言葉の力によるものかを見極めることが、これからの指導の鍵になります。",
+        "日常の家庭生活に目を向ければ、算数の力を伸ばすためには計算カードの枚数を増やすだけでなく、日々の読書習慣や、夕食時の豊かな会話、言葉の意味を面白がる対話の積み重ねが、何よりの土台となることが見えてきます。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For Tokyo families navigating the high-stakes world of 中学受験 (junior-high entrance exams), this research reframes a very familiar household scene. When a nine-year-old struggles with lengthy word problems on a mock exam from SAPIX or 四谷大塚, the knee-jerk reaction is often to assign more calculation drills. This study suggests the real bottleneck is often linguistic.",
+        "In Japan's selective school entrance exams, math problems are rarely straightforward arithmetic. They are dense paragraphs of narrative logic where candidates must translate complex Japanese sentences into mathematical expressions under severe time pressure.",
+        "The timeframe for this realization to influence juku curriculum design is already underway in progressive tutoring programmes, but widespread diagnostic shifts across major test-prep providers like 日能研 or 早稲田アカデミー will likely take 3 to 5 years as entrance-exam questions increasingly emphasize reading comprehension and logical explanation.",
+        "Japanese institutions like the ベネッセ教育総合研究所 (Benesse Educational Research Institute) have long tracked the link between early reading habits and later analytical performance, yet daily tutoring schedules in Tokyo still lean heavily toward repetitive calculation.",
+        "Ultimately, helping a child succeed in competitive academic environments is less about relentless arithmetic drills and more about building the rich linguistic soil from which logical reasoning naturally grows."
+      ],
+      "ja": [
+        "中学受験を控えた東京のご家庭にとって、模試の長文による文章題で我が子が鉛筆を止めている姿は、見慣れた光景かもしれません。SAPIXや四谷大塚のテキストを開き、計算ミスを叱る前に、ふと立ち止まってみる価値があります。今回の研究は、そのつまずきが計算力ではなく「日本語の構造を読み解く力」に起因している可能性を示しているからです。",
+        "日本の難関中学の入試問題は、単なる暗記や機械的な計算では太刀打ちできません。限られた制限時間の中で、複雑な日本語の言い回しを正確に読み解き、数式へと翻訳する高い読解力が最初から求められています。算数の試験でありながら、実は極めて高度な国語力が試されているという現実があります。",
+        "こうした知見が大手進学塾のカリキュラムや指導法に本格的に反映されるまでには、今後3〜5年ほどの時間を要すると見られますが、日能研や早稲田アカデミーなどの現場でも、思考力や記述力を重視する入試問題への対応はすでに模索されています。",
+        "国内では、ベネッセ教育総合研究所などが子どもの読書習慣と論理的思考力の相関について調査を重ねていますが、東京の家庭における日々の学習は依然として反復計算ドリルに偏りがちです。",
+        "算数の成績を伸ばす近道は、机に向かって計算ドリルを何枚もこなすことだけでなく、親子で本を読み、言葉の意味や論理の筋道について楽しく語り合う、そんな日々の会話のなかに隠されているのかもしれません。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Math struggles often begin as language hurdles",
+        "ja": "算数のつまずきは言葉のつまずきから始まる"
+      },
+      "whoForWhat": {
+        "en": "For Tokyo parents of elementary schoolers preparing for junior-high entrance exams and wondering why word problems are proving difficult.",
+        "ja": "文章題になると手が止まる小学校高分子どもの家庭学習に悩む東京の保護者へ。"
+      },
+      "vsJapanContext": {
+        "en": "Connects to the SAPIX and 四谷大塚 中学受験 curriculum where complex word problems demand advanced reading comprehension alongside arithmetic.",
+        "ja": "SAPIXや四谷大塚の中学受験カリキュラムで出題される長文の文章題と、高い読解力の必要性に直結します。"
+      },
+      "tokyoNote": {
+        "en": "In Tokyo's juku culture, math is often drilled as calculation; this research reminds us that narrative comprehension is the true foundation.",
+        "ja": "計算練習に偏りがちな東京の塾通いですが、算数の本質が読解力にあるという視点は家庭での伴走の仕方を大きく変えます。"
+      }
+    },
+    "source": {
+      "name": "ScienceDaily — Educational Psychology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm"
+    },
+    "sourceGuid": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+    "status": "published"
+  },
+  {
     "slug": "beyond-the-lunchbox-how-early-diets-shape-emotional-resilience",
     "category": "early-childhood",
     "issue": "Vol. 07",
@@ -6478,8 +6690,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#C8DFCB"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C9E0CC"
     },
     "title": {
       "en": "AI Tutors: Beyond Correct Answers to True Understanding",
@@ -6790,8 +7002,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#C9E0CC"
+      "src": "https://images.unsplash.com/photo-1573164713619-24c711fe7878?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C4DDC6"
     },
     "title": {
       "en": "LLM Tutors Show Gaps in Adapting to Diverse Student Solutions",
@@ -7196,8 +7408,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1573164713619-24c711fe7878?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#C4DDC6"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C8DFCB"
     },
     "title": {
       "en": "AI Tutor Interactions Offer Subtle Clues to Student Performance, Especially for Struggling Learners",
@@ -8004,214 +8216,6 @@
       "url": "https://hechingerreport.org/most-home-based-child-care-is-run-by-people-over-50-who-is-going-to-replace-them/"
     },
     "sourceGuid": "https://hechingerreport.org/?p=118324",
-    "status": "published"
-  },
-  {
-    "slug": "nurturing-curiosity-a-sculptors-journey-against-ai-generated-content",
-    "category": "methods",
-    "issue": "Vol. 05",
-    "publishedAt": "2026-10-19T10:01:00.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#BFDFF2"
-    },
-    "title": {
-      "en": "Nurturing Curiosity: A Sculptor's Journey Against AI-Generated Content",
-      "ja": "好奇心を育む：AI時代における彫刻家の創造的挑戦"
-    },
-    "dek": {
-      "en": "A sculptor's work, driven by childhood curiosity and crafted from discarded objects, offers a powerful reminder of human creativity's enduring value in an age of abundant AI-generated content.",
-      "ja": "幼い頃の好奇心に導かれ、廃棄物からキネティックアートを生み出す彫刻家。その作品は、AI生成コンテンツが溢れる時代において、人間本来の創造性の価値を強く問いかけます。"
-    },
-    "author": {
-      "en": "WORLD STUDY TOKYO Editors",
-      "ja": "WORLD STUDY TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, October 19, 2026",
-      "ja": "東京、2026年10月19日"
-    },
-    "tags": [
-      {
-        "en": "curiosity",
-        "ja": "好奇心"
-      },
-      {
-        "en": "creativity",
-        "ja": "創造性"
-      },
-      {
-        "en": "hands-on learning",
-        "ja": "実践的学習"
-      },
-      {
-        "en": "AI",
-        "ja": "AI"
-      }
-    ],
-    "body": {
-      "en": [
-        "A recent video feature by Portraits of Another Life on Psyche explores the work of a sculptor whose kinetic artworks, fashioned from discarded objects, are presented as an antidote to the perceived 'AI slop'. His creative journey is deeply rooted in a childhood curiosity for how things work and how they can be repurposed, offering a compelling narrative on the origins of genuine human ingenuity.",
-        "The core of this sculptor's practice lies in an unyielding curiosity, a trait often observed and celebrated in early childhood. Unlike AI, which operates on algorithms and existing data, his art emerges from a direct, tactile engagement with the physical world. He transforms what others deem waste into intricate, moving sculptures, demonstrating a unique problem-solving approach and an imaginative vision that cannot be easily replicated by machines.",
-        "This emphasis on hands-on creation and intrinsic motivation holds significant implications for how we view learning and skill development today. In an era where artificial intelligence can quickly generate text, images, and even simple designs, the human capacity for original thought, physical dexterity, and the ability to find beauty and function in the overlooked becomes increasingly valuable. It suggests that true creativity is not just about generating ideas, but about the iterative process of making, failing, and refining.",
-        "The concept of his work as an 'antidote to AI slop' highlights a growing concern about the quality and authenticity of digitally generated content. While AI can produce volume, it often lacks the unique perspective, emotional depth, and tangible imperfection that define human art and innovation. The sculptor's pieces, with their history embedded in found objects and their whimsical movements, offer a refreshing contrast, inviting viewers to connect with the human touch.",
-        "> Driven by childhood curiosity, a sculptor turns discarded objects into kinetic artworks that are the antidote to AI slop.",
-        "For families and educators, this story underscores the importance of fostering environments where children can explore, tinker, and create without strict parameters. Providing access to diverse materials, encouraging open-ended play, and valuing the process of discovery over a perfect final product can cultivate the kind of deep curiosity and problem-solving skills that are essential for navigating a future shaped by AI. It is a reminder that some of the most profound learning happens not in front of a screen, but through the direct manipulation of the world around us.",
-        "The ongoing conversation about human creativity versus artificial intelligence will continue to evolve. This sculptor's work serves as a tangible example of what makes human creativity distinct: its foundation in personal experience, its embrace of imperfection, and its capacity to imbue meaning into the mundane. As AI becomes more sophisticated, the unique value of human-led, hands-on creation, driven by an innate sense of wonder, will only grow."
-      ],
-      "ja": [
-        "Psycheに掲載された「Portraits of Another Life」の最新動画記事は、廃棄されたオブジェから生み出されるキネティックアートを手がける彫刻家の作品を紹介しています。彼の作品は、「AIが生み出す陳腐なもの（AI slop）」への解毒剤として提示されており、その創造の旅は、幼少期の好奇心と物事の仕組みへの探究心に深く根ざしています。これは、真の人間的独創性の源泉について説得力のある物語を提供しています。",
-        "この彫刻家の創作活動の中心にあるのは、幼少期によく見られ、称賛される「飽くなき好奇心」です。アルゴリズムと既存のデータに基づいて機能するAIとは異なり、彼の芸術は物理的な世界との直接的で触覚的な関わりから生まれます。他者が廃棄物とみなすものを精巧で動く彫刻へと変貌させる彼の手法は、機械では容易に再現できない独特の問題解決アプローチと想像力豊かなビジョンを示しています。",
-        "この手作業による創造と内発的動機付けへの重点は、今日の学習とスキルの発達をどのように捉えるかについて重要な示唆を与えます。人工知能がテキスト、画像、さらには単純なデザインを迅速に生成できる時代において、人間の持つ独自の思考力、身体的器用さ、そして見過ごされがちなものの中に美と機能を見出す能力は、ますます価値を増しています。真の創造性とは、単にアイデアを生み出すことだけでなく、試行錯誤を繰り返しながら作り上げ、洗練させていく反復的なプロセスにあることを示唆しています。",
-        "彼の作品が「AIが生み出す陳腐なものへの解毒剤」と表現されることは、デジタル生成コンテンツの質と真正性に対する懸念の高まりを浮き彫りにします。AIは大量のコンテンツを生成できますが、人間のアートやイノベーションを特徴づける独自の視点、感情的な深さ、そして触覚的な不完全さを欠くことがよくあります。彫刻家の作品は、見つけられたオブジェに歴史が宿り、その気まぐれな動きが人間らしさを感じさせ、見る人を人間の手による創造と結びつけ、爽やかな対比を生み出しています。",
-        "「幼い頃の好奇心に導かれ、彫刻家は廃棄されたオブジェをキネティックアートに変え、AIが生み出す陳腐なものへの解毒剤としています。」",
-        "家庭や教育者にとって、この物語は、子どもたちが厳密な制約なしに探求し、いじくり回し、創造できる環境を育むことの重要性を強調しています。多様な素材へのアクセスを提供し、自由な発想の遊びを奨励し、完璧な最終製品よりも発見のプロセスを重視することは、AIによって形成される未来を乗り越えるために不可欠な、深い好奇心と問題解決能力を育むことができます。最も深い学びのいくつかは、スクリーンの前ではなく、私たちを取り巻く世界を直接操作することを通じて起こるということを思い出させてくれます。",
-        "人間本来の創造性と人工知能に関する議論は、今後も進化し続けるでしょう。この彫刻家の作品は、人間の創造性がなぜ独特であるのかを具体的に示す好例です。それは個人的な経験に根差し、不完全さを受け入れ、日常の中に意味を吹き込む能力を持つからです。AIがより洗練されていくにつれて、生来の驚きの感覚に突き動かされる人間主導の手作業による創造の独自性は、ますます高まることでしょう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This sculptor's story reminds us that true innovation often springs from an unfiltered childhood curiosity and hands-on engagement with the world. For Tokyo families, this means recognizing that beyond academic rigor, fostering a child's innate desire to explore, dismantle, and rebuild — to understand how things truly work — is a profound form of learning. It’s about valuing the process of discovery, much like a child figuring out how to make a complex LEGO structure move, rather than just following instructions.",
-        "The implications for Tokyo families are significant, especially when considering a child's overall development and future readiness. While the focus in many Japanese educational settings, particularly in preparation for 中学受験 (junior high entrance exams), often leans towards rote memorization and problem-solving within defined parameters, this perspective highlights the need for unstructured creative time. It suggests that skills like critical thinking, adaptability, and original problem-solving — which are increasingly sought after in 総合型選抜 (holistic university admissions) and overseas university applications — are cultivated through this kind of open-ended, curiosity-driven play.",
-        "The shift towards valuing such skills is already happening, albeit slowly. Some international schools in Tokyo and progressive domestic private schools already incorporate project-based learning and design thinking into their curricula. We might see a broader impact within 5-10 years, gated by a gradual integration of more experiential learning into the 文部科学省 (MEXT) 学習指導要領 (curriculum guidelines) or, more immediately, through the increasing emphasis on creative portfolios and essays in university admissions, especially for 海外大学 (overseas universities).",
-        "In Japan, while traditional institutions like 公文式 (Kumon) or ベネッセ進研ゼミ (Benesse Shinkenzemi) focus on structured academic mastery, newer educational models like N高等学校・S高等学校 (N/S High School) are notable for their emphasis on project-based learning and fostering independent thought. However, the concept of freely repurposing 'discarded objects' for creative expression, without a pre-defined curriculum or outcome, remains less prevalent in mainstream education. Tokyo families can seek out workshops or environments that encourage this kind of hands-on, exploratory play to complement more structured learning."
-      ],
-      "ja": [
-        "この彫刻家の物語は、真のイノベーションが、フィルターを通さない幼少期の好奇心と、世界との実践的な関わりから生まれることを私たちに教えてくれます。東京の家庭にとって、これは学業の厳しさだけでなく、子どもが探求し、分解し、再構築し、物事が本当にどのように機能するかを理解したいという生来の欲求を育むことが、深い学びの形であると認識することを示唆します。それは、説明書通りに作るだけでなく、複雑なレゴの構造を動かす方法を子どもが自分で見つけ出すように、発見のプロセスを重視することです。",
-        "東京の家庭にとっての示唆は大きく、特に子どもの全体的な発達と将来への準備を考える上で重要です。日本国内の多くの教育現場、特に中学受験対策では、しばしば暗記や定義された範囲内での問題解決に重点が置かれがちですが、この視点は、非構造的な創造的時間の必要性を強調します。総合型選抜（学力試験だけでなく、課外活動や推薦書などで人物全体を評価する入試方式）や海外大学への出願でますます求められる批判的思考力、適応力、独創的な問題解決能力は、このような自由な発想と好奇心に駆られた遊びを通じて培われると考えられます。",
-        "このようなスキルの評価への転換は、ゆっくりとではありますが、すでに始まっています。都内のインターナショナルスクールや一部の先進的な国内私立学校では、すでにプロジェクトベース学習やデザイン思考をカリキュラムに取り入れています。より広範な影響は、文部科学省の学習指導要領への体験学習の段階的な導入、あるいはより直接的には、特に海外大学への出願における創造的なポートフォリオやエッセイへの重視の高まりを通じて、5〜10年以内に見られるかもしれません。",
-        "日本では、公文式やベネッセ進研ゼミのような伝統的な教育機関が体系的な学力向上に注力する一方で、N高等学校・S高等学校のような新しい教育モデルは、プロジェクトベース学習や自律的な思考の育成に力を入れています。しかし、「廃棄されたオブジェ」を事前のカリキュラムや成果にとらわれずに創造的な表現に再利用するという概念は、主流の教育ではまだあまり普及していません。東京の家庭は、より構造化された学習を補完するために、このような実践的で探求的な遊びを奨励するワークショップや環境を探すことができます。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Curiosity, creativity, and human-led making against AI.",
-        "ja": "好奇心と創造性、AI時代の「手でつくる」価値。"
-      },
-      "whoForWhat": {
-        "en": "For Tokyo families with children of all ages, this piece explores how nurturing curiosity and hands-on creativity from an early age can prepare them for a future where unique human skills are paramount amidst AI advancements.",
-        "ja": "AIの進化の中で人間独自のスキルが重要となる未来に向け、幼少期からの好奇心と実践的な創造性を育むことの意義を考える、あらゆる年齢の子どもを持つ東京の保護者向け。"
-      },
-      "vsJapanContext": {
-        "en": "This contrasts with Japan's traditional emphasis on structured learning and exam preparation (中学受験), highlighting a growing global trend towards valuing open-ended creativity, a skill increasingly sought in 総合型選抜 and international school admissions.",
-        "ja": "日本の伝統的な構造化された学習や受験準備（中学受験）とは対照的に、自由な発想に基づく創造性を重視する世界的な傾向を示唆しており、これは総合型選抜やインターナショナルスクールの入試でますます求められるスキルです。"
-      },
-      "tokyoNote": {
-        "en": "Tokyo parents might find it challenging to integrate extensive hands-on creative projects into busy schedules or limited home spaces. However, the core message is about mindset: valuing process over product and encouraging everyday tinkering, which aligns with the evolving focus on holistic development in some international and progressive domestic schools.",
-        "ja": "東京の保護者にとって、多忙なスケジュールや限られた住空間の中で大規模な手作業の創造的プロジェクトを取り入れるのは難しいかもしれません。しかし、本質は「完成品より過程を重視する」という考え方であり、日常的な工夫を奨励することは、一部のインターナショナルスクールや先進的な国内学校における全人的育成の重視と共通するものです。"
-      }
-    },
-    "source": {
-      "name": "Psyche",
-      "url": "https://psyche.co/videos/i-take-silly-very-seriously-a-kinetic-sculptors-credo-of-creation"
-    },
-    "sourceGuid": "urn:id:9023",
-    "status": "published"
-  },
-  {
-    "slug": "fish-oil-supplements-may-not-boost-memory-or-protect-brain-study-suggests",
-    "category": "research",
-    "issue": "Vol. 05",
-    "publishedAt": "2026-10-22T12:46:24.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://www.sciencedaily.com/images/1920/fish-oil-omega-3-capsules-dha-epa.webp",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Fish Oil Supplements May Not Boost Memory or Protect Brain, Study Suggests",
-      "ja": "魚油サプリメント、記憶力向上や脳保護効果は限定的との研究結果"
-    },
-    "dek": {
-      "en": "A two-year clinical trial found that while omega-3s from fish oil reached the brain, they did not improve memory or prevent brain shrinkage, suggesting whole foods may be key.",
-      "ja": "2年間の臨床試験で、魚油サプリメントのオメガ3は脳に届くものの、記憶力向上や脳の萎縮防止効果は見られませんでした。研究は、自然食品からの摂取が重要だと示唆しています。"
-    },
-    "author": {
-      "en": "WORLD STUDY TOKYO Editors",
-      "ja": "WORLD STUDY TOKYO 編集部"
-    },
-    "location": {
-      "en": "October 22, 2026",
-      "ja": "2026年10月22日"
-    },
-    "tags": [
-      {
-        "en": "Nutrition",
-        "ja": "栄養"
-      },
-      {
-        "en": "Brain Health",
-        "ja": "脳の健康"
-      },
-      {
-        "en": "Supplements",
-        "ja": "サプリメント"
-      },
-      {
-        "en": "Cognitive Development",
-        "ja": "認知発達"
-      }
-    ],
-    "body": {
-      "en": [
-        "A recent two-year clinical trial, published in late 2026, has cast doubt on the effectiveness of fish oil supplements for enhancing memory and preventing brain shrinkage associated with Alzheimer's disease. Researchers involved in the study found that while the supplements successfully delivered omega-3 fatty acids to the brain, this did not translate into measurable cognitive benefits.",
-        "Millions of individuals globally, including many parents, choose fish oil supplements for perceived brain health benefits, often for themselves or their children. This study challenges the widespread assumption that simply supplementing omega-3s is sufficient. The trial's design specifically looked at cognitive function and brain volume, key indicators relevant to long-term brain health and learning capacity.",
-        "The study tracked participants over two years, meticulously measuring omega-3 levels in the brain and assessing cognitive performance through various tests. Despite the successful delivery of omega-3s, there was no significant difference in memory scores or brain volume between the supplement group and the placebo group. This suggests a more complex relationship between nutrient intake, brain health, and cognitive outcomes than previously understood.",
-        "The researchers hypothesize that the benefits often attributed to omega-3s might stem from consuming these nutrients as part of a balanced diet rich in whole foods, rather than from isolated supplements.",
-        "> \"Researchers suspect that getting these nutrients through a healthy diet may offer benefits that supplements alone cannot provide.\"",
-        "This perspective highlights the synergistic effects of various nutrients found in whole foods, which supplements may not replicate.",
-        "The findings prompt a re-evaluation of current dietary advice and supplement use. While the study focused on adults and Alzheimer's, its implications extend to the broader conversation around children's brain development and learning. Future research may need to explore the specific compounds in whole fish that contribute to brain health, or the optimal dietary patterns that support cognitive function across the lifespan. For parents, this reinforces the importance of a diverse, nutrient-rich diet over reliance on single supplements."
-      ],
-      "ja": [
-        "2026年後半に発表された2年間の臨床試験が、記憶力の向上やアルツハイマー病に関連する脳の萎縮防止における魚油サプリメントの効果に疑問を投げかけています。この研究に携わった研究者たちは、サプリメントがオメガ3脂肪酸を脳に届けることには成功したものの、それが測定可能な認知機能の改善にはつながらなかったと報告しています。",
-        "世界中で数百万人の人々、特に多くの保護者が、脳の健康増進を期待して魚油サプリメントを摂取しています。この研究は、単にオメガ3を補給するだけで十分であるという広範な仮説に異議を唱えるものです。試験は、長期的な脳の健康と学習能力に関連する主要な指標である認知機能と脳容積に焦点を当てて実施されました。",
-        "この研究では、参加者を2年間にわたり追跡し、脳内のオメガ3レベルを詳細に測定するとともに、さまざまなテストを通じて認知能力を評価しました。オメガ3の脳への供給は成功したにもかかわらず、サプリメント摂取グループとプラセボ（偽薬）グループの間で、記憶スコアや脳容積に有意な差は見られませんでした。これは、栄養摂取、脳の健康、そして認知機能の結果の間に、これまで考えられていたよりも複雑な関係があることを示唆しています。",
-        "研究者たちは、オメガ3に起因するとされる恩恵は、単独のサプリメントからではなく、栄養豊富な自然食品を含むバランスの取れた食事の一部としてこれらの栄養素を摂取することから生じる可能性があると推測しています。",
-        "> 「研究者たちは、これらの栄養素を健康的な食事を通して摂取することが、サプリメント単独では提供できない恩恵をもたらす可能性があると見ています。」",
-        "この見方は、サプリメントでは再現できない、自然食品に含まれる多様な栄養素の相乗効果の重要性を強調しています。",
-        "この結果は、現在の食事に関するアドバイスやサプリメントの利用方法の再評価を促すものです。この研究は成人およびアルツハイマー病に焦点を当てていますが、その示唆は子どもの脳の発達と学習に関するより広範な議論にも及びます。今後の研究では、魚全体に含まれる脳の健康に寄与する特定の化合物や、生涯にわたって認知機能をサポートする最適な食生活パターンを探求する必要があるかもしれません。保護者にとっては、単一のサプリメントに頼るよりも、多様で栄養豊富な食事の重要性を改めて認識させるものと言えるでしょう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This new study tells us that while fish oil supplements effectively get omega-3s into the brain, they didn't improve memory or prevent brain shrinkage in adults over two years. Think of it like this: just putting fuel in a car doesn't guarantee it will run perfectly if other parts are missing or broken. The researchers suggest that the actual benefits linked to omega-3s might come from eating whole fish and a varied diet, where many nutrients work together, rather than from a single pill. It's less about the ingredient in isolation and more about the entire recipe.",
-        "For Tokyo families, this finding could influence decisions in several areas. First, it might shift focus away from costly individual supplements for children's brain development towards investing in high-quality, diverse food sources. Second, it could encourage schools or childcare facilities to emphasize whole-food nutrition education. Third, it might subtly impact how parents approach preparing for entrance exams, prioritizing consistent, healthy meals over quick fixes for cognitive enhancement.",
-        "We might see a gradual shift in parental awareness and purchasing habits within 2–3 years, as this kind of research gains traction in Japanese parenting media. A more significant impact on institutional practices, like school lunch programs or national dietary guidelines, would likely take 5–10 years, gated by MEXT's (Ministry of Education, Culture, Sports, Science and Technology) review cycles and public health initiatives.",
-        "While there isn't a direct Japanese counterpart for \"fish oil supplement ineffectiveness,\" organizations like ベネッセ教育総合研究所 (Benesse Educational Research Institute) and the national dietary guidelines promoted by the Ministry of Health, Labour and Welfare already emphasize balanced nutrition for child development. This research aligns with their existing advice, underscoring that a holistic approach to diet, rather than specific supplements, is key."
-      ],
-      "ja": [
-        "この新しい研究が示唆するのは、魚油サプリメントは確かにオメガ3を脳に届けますが、2年間の追跡調査では、成人の記憶力向上や脳の萎縮防止にはつながりませんでした。これは、車にガソリンを入れるだけでは、他の部品が欠けていたり壊れていたりすれば完璧には走らないのと似ています。研究者たちは、オメガ3の実際の恩恵は、単一のサプリメントからではなく、多くの栄養素が相乗的に作用する、丸ごとの魚や多様な食生活から得られるのではないかと示唆しています。大切なのは、特定の成分単体ではなく、食事全体の組み合わせだという視点です。",
-        "東京で子育てをするご家庭にとって、この発見はいくつかの意思決定に影響を与える可能性があります。まず、子どもの脳の発達のために高価な個別のサプリメントに頼るよりも、質の高い多様な食材への投資へと焦点を移すきっかけになるかもしれません。次に、学校や保育施設が、加工食品よりも自然食品の栄養教育を重視するようになる可能性も考えられます。そして、受験対策においても、認知機能の即効薬を求めるよりも、一貫して健康的な食事を優先するアプローチへと、意識が緩やかに変わっていくかもしれません。",
-        "この種の研究が日本の育児メディアで注目されるにつれて、保護者の意識やサプリメント購入の習慣には、2〜3年以内に緩やかな変化が見られるかもしれません。しかし、学校給食プログラムや国の食育ガイドラインといった制度的な実践に大きな影響が出るには、文部科学省の検討サイクルや公衆衛生イニシアティブを考慮すると、5〜10年かかる可能性が高いでしょう。",
-        "魚油サプリメントの効果に関する直接的な日本の研究はまだ少ないですが、ベネッセ教育総合研究所や厚生労働省が推進する国の食生活指針は、子どもの発達におけるバランスの取れた栄養の重要性をすでに強調しています。この研究結果は、特定のサプリメントよりも、食生活全体を包括的に捉えるアプローチが重要であるという、既存の日本の食育の考え方と一致するものです。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Fish oil supplements show no memory benefit in new study.",
-        "ja": "魚油サプリメント、記憶力向上効果は示さず。"
-      },
-      "whoForWhat": {
-        "en": "For Tokyo families considering fish oil supplements for their children's cognitive development or their own brain health, this study offers a critical perspective on the efficacy of isolated nutrients versus whole-food diets.",
-        "ja": "お子様の認知発達やご自身の脳の健康のために魚油サプリメントを検討している東京の保護者にとって、単一栄養素の摂取とバランスの取れた食生活のどちらが重要か、新たな視点を提供する研究です。"
-      },
-      "vsJapanContext": {
-        "en": "This finding challenges the common perception in Japan, often seen in advertisements for supplements like DHA/EPA, that isolated nutrients are a direct path to enhanced brain function, contrasting with traditional emphasis on balanced meals (一汁三菜).",
-        "ja": "DHA・EPAなどのサプリメント広告でよく見られる「単一栄養素が脳機能向上に直結する」という日本の一般的な認識に対し、この研究はバランスの取れた食生活（一汁三菜）の重要性を再考させるものです。"
-      },
-      "tokyoNote": {
-        "en": "Tokyo parents often seek ways to support their children's learning, including dietary supplements. This research reminds us that while nutrients are vital, their impact may be more profound when consumed as part of a varied diet, rather than relying solely on pills, especially given the cost and varying quality of supplements on the market.",
-        "ja": "東京の保護者は、子どもの学習をサポートするために食事やサプリメントに気を配ることが少なくありません。この研究は、栄養素は重要であるものの、その効果は多様な食材からの摂取によって最大化され、高価なサプリメントに過度に頼るよりも、バランスの取れた食事が基本であるという大切な視点を提供します。"
-      }
-    },
-    "source": {
-      "name": "ScienceDaily — Child Development",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261020085427.htm"
-    },
-    "sourceGuid": "https://www.sciencedaily.com/releases/2026/10/261020085427.htm",
     "status": "published"
   }
 ]

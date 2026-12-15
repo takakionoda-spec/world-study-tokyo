@@ -1,5 +1,9 @@
 {
   "seen": [
+    "https://www.technologyreview.com/?p=1152972",
+    "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+    "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+    "urn:id:9203",
     "https://hechingerreport.org/?p=119502",
     "http://arxiv.org/abs/2612.13798v1",
     "https://hechingerreport.org/?p=119550",
@@ -357,7 +361,7 @@
     "urn:id:8909",
     "tag:theconversation.com,2011:article/284069"
   ],
-  "lastRunAt": "2026-12-14T09:00:19.617Z",
-  "lastSuccessAt": "2026-12-11T10:21:38.162Z",
-  "totalRuns": 189
+  "lastRunAt": "2026-12-15T14:59:52.967Z",
+  "lastSuccessAt": "2026-12-15T14:59:52.967Z",
+  "totalRuns": 190
 }
