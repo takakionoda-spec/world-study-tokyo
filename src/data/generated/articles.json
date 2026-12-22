@@ -1,5 +1,109 @@
 [
   {
+    "slug": "getting-it-done-or-learning-to-do-it-how-programming-students-navigate-generativ",
+    "category": "ai-edu",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-18T16:08:42.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1561089489-f13d5e730d72?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D2E4D5"
+    },
+    "title": {
+      "en": "Getting It Done or Learning to Do It? How Programming Students Navigate Generative AI",
+      "ja": "答えを出すか、自力で学ぶか――生成AIとプログラミング学習のジレンマ"
+    },
+    "dek": {
+      "en": "A new study reveals that 86 percent of computer science students use generative AI weekly, while only 12 percent receive instructor encouragement, highlighting a widening gap between autonomous student habits and classroom design.",
+      "ja": "情報科学系の学生の86%が週に何度も生成AIを使う一方、教員から推奨されているのはわずか12%。自習の現場と授業設計の乖離が浮き彫りになっています。"
+    },
+    "author": {
+      "en": "WORLD STUDY TOKYO Editors",
+      "ja": "WORLD STUDY TOKYO 編集部"
+    },
+    "location": {
+      "en": "December 18, 2026",
+      "ja": "2026年12月18日"
+    },
+    "tags": [
+      {
+        "en": "Generative AI",
+        "ja": "生成AI"
+      },
+      {
+        "en": "Programming",
+        "ja": "プログラミング教育"
+      },
+      {
+        "en": "Higher Education",
+        "ja": "高等教育"
+      },
+      {
+        "en": "Study Habits",
+        "ja": "学習習慣"
+      }
+    ],
+    "body": {
+      "en": [
+        "Generative artificial intelligence (GenAI) has fundamentally altered how students approach coursework, functioning simultaneously as a tireless private tutor and a shortcut that bypasses core intellectual struggle. Researchers exploring this tension recently conducted a mixed-methods study combining descriptive analysis of 96 completed surveys with inductive coding of 159 free-text responses from 66 computer science and business informatics students at two universities.",
+        "The findings quantify a reality familiar to anyone watching university and high-school study habits evolve: 86 percent of students report using generative AI tools at least several times a week, yet only 12 percent say their instructors encourage such frequent use. This chasm leaves learners to establish their own ad-hoc ethical boundaries under heavy coursework and peer pressure.",
+        "> Most perceive GenAI as both a learning aid and a risk to their learning progress.",
+        "Students clearly articulate the dual nature of these systems. On one hand, they praise conversational models for explaining difficult abstract concepts at midnight, breaking down error messages, and serving as an always-available sounding board. On the other hand, many admit to finishing assignments without building the independent understanding required to solve similar problems unaided—a gap that tends to expose itself painfully when examination day arrives.",
+        "Beyond academic integrity and superficial problem-solving, respondents flagged practical hazards including variable output quality, the erosion of human interaction with peers and professors, and a growing equity divide between students who can afford premium subscription tiers and those restricted to free versions. In response, the researchers formulated seven concrete recommendations for educators, urging them to make AI policies explicit, shift toward assessments that verify individual reasoning, and consciously protect the spaces where students struggle together.",
+        "For families observing older teenagers navigate university coursework or advanced programming electives, this study offers empirical backing for dinner-table suspicions. When a tool can generate a clean script in seconds, the hardest part of learning is no longer typing syntax; it is deciding whether to let the machine do the thinking or to endure the slow, frustrating work of building mental models from scratch."
+      ],
+      "ja": [
+        "生成AI（人工知能を用いた文章やコードの自動生成ツール）は、深夜でも文句一つ言わずに質問に答えてくれる家庭教師であると同時に、思考のプロセスをそっくり迂回してしまう近道にもなり得ます。大学の情報科学やビジネス情報学の学生を対象に行われた最新の調査は、学生たちがこの便利な技術とどのように向き合い、どのようなジレンマを抱えているかを明らかにしました。",
+        "研究チームは、2つの大学に通う学生96名からの回答と、66名による159件の自由記述を分析しました。その結果は、多くの家庭や教室で薄々感じられていた実態を数字で裏付けています。学生の86%が週に何度も生成AIを利用している一方で、教員からその頻度での利用を推奨されていると答えたのはわずか12%に留まりました。",
+        "> 学生の大半は、生成AIを学習の強力な助けであると同時に、自身の学びの進捗に対するリスクでもあると捉えている。",
+        "学生たちは、AIが持つ二面性を冷静に見つめています。エラーメッセージの意味を噛み砕いて説明してくれる家庭教師役として重宝する一方で、自力で考える力を養う前に完成された答えを受け取ってしまい、定期試験の場で自分の実力不足に直面して初めてその代償に気づくという声が寄せられています。",
+        "さらに、出力されるコードの正確さのばらつき、教員や友人との対話時間の減少、そして有料プランを使える学生と無料版に頼らざるを得ない学生間での格差といった問題も指摘されました。研究チームは、教育現場に向けて、AI利用のルールを明確にすること、個人の理解度を測る評価方法への転換、そして人間同士の対話の重要性を再確認することなど、7つの提言をまとめています。",
+        "大学受験や情報系学部の進学を控えた子供を持つ家庭にとっても、この研究は示唆に富んでいます。コードや論文の草案が一瞬で仕上がる時代において、学ぶことの本質は「正解にたどり着くこと」から「自ら試行錯誤して概念を自分のものにすること」へとシフトしています。便利さのなかでいかに健全な負荷を保つかという問いは、プログラミングに限らず、これからのすべての学習者が向き合うべき課題となっています。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "This study examines how computer science students navigate generative AI tools, finding that heavy autonomous use far outpaces formal classroom guidance and creates gaps in foundational understanding.",
+        "For Tokyo families, this dynamic is already familiar territory in the context of prep schools (juku) and university entrance exams. As AI tutors and automated essay-checkers become ubiquitous in high-school and university preparation, students face the temptation to use them for quick answers rather than deep comprehension—a habit that collides directly with rigorous entrance exams like the Daigaku Nyugaku Kyotsu Test or university-specific holistic selection processes.",
+        "This tension will likely evolve over the next 2 to 3 years as major prep institutions like SAPIX, Yotsuya Otsuka, or major cram schools formalize their own AI policies and integrate guided AI coaching into homework routines, moving away from a total ban toward regulated implementation.",
+        "In Japan, platforms such as Atama+ (atama plus — an AI-driven personalized learning system used in many juku) and various EdTech offerings from Benesse already attempt to balance automated practice with human mentorship, illustrating the domestic search for a middle ground.",
+        "When a student relies on AI to bypass the productive struggle of problem-solving, the score on a take-home assignment looks pristine, but the understanding tested in a high-stakes exam room evaporates."
+      ],
+      "ja": [
+        "今回の研究は、プログラミングを学ぶ学生たちが生成AIの利便性と自立的な思考力の維持の間で揺れ動いている実態を明らかにしました。",
+        "東京で子育てや受験に向き合うご家庭にとって、この状況は決して対岸の火事ではありません。中学受験や大学受験に向けた学習塾（juku）や自宅学習において、AI教材や添削アプリが身近になるにつれ、「解答までのプロセスをAIに任せてしまう誘惑」と「自力で考える力の育成」のバランスは、まさに現代の大きな課題となっています。",
+        "この問題は、今後1〜3年のうちに、SAPIXや四谷大塚といった大手進学塾や中高一貫校が独自のAI活用ガイドラインを定め、単なる禁止から「適切な指導を伴う活用」へと舵を切る中で、さらに現実味を帯びてくるでしょう。",
+        "日本国内では、AIを活用した個別最適化学習システムである「Atama+（アタマプラス ── 生徒のつまずきをAIが分析し、一人ひとりに合わせたカリキュラムを提供する学習システム）」や、ベネッセコーポレーションの各種EdTechサービスが、機械的な効率化と人間の講師による伴走のバランスを模索し始めています。",
+        "便利なツールに頼り切って自ら悩む時間を削ってしまうと、宿題の表面的な完成度は上がっても、大学入学共通テストや総合型選抜の現場で試される「自分の頭で組み立てる力」は育ちません。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Students use AI constantly while classes lag behind",
+        "ja": "生徒のAI利用に授業が追いつかない現実"
+      },
+      "whoForWhat": {
+        "en": "For Tokyo families with high school or university students navigating programming, coding electives, and the temptation of generative AI tools at home.",
+        "ja": "プログラミングや情報系の学習を進め、自宅での生成AIの利用と学力の関係に迷う高校生・大学生のお子様を持つご家庭へ。"
+      },
+      "vsJapanContext": {
+        "en": "Connects to the ongoing debate across Japanese high schools and juku regarding how to regulate AI tools in homework and entrance exam preparation.",
+        "ja": "日本の高校や進学塾における、宿題や受験勉強での生成AIの利用ルールを巡る議論と直接重なる課題です。"
+      },
+      "tokyoNote": {
+        "en": "While Western universities debate honor codes, Tokyo cram schools are quietly building AI tools that track whether a student actually mastered the underlying concept.",
+        "ja": "欧米の大学が不正利用の議論に揺れる一方、日本の主要な学習塾やEdTech企業は、生徒が本当に概念を理解したかを追跡するAIの導入を進めています。"
+      }
+    },
+    "source": {
+      "name": "arXiv cs.CY",
+      "url": "http://arxiv.org/abs/2612.31456v1"
+    },
+    "sourceGuid": "http://arxiv.org/abs/2612.31456v1",
+    "status": "published"
+  },
+  {
     "slug": "daylight-habits-before-bedtime-how-morning-light-shapes-child-sleep",
     "category": "early-childhood",
     "issue": "Vol. 07",
@@ -6690,8 +6794,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CDE3CF"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D0E4D3"
     },
     "title": {
       "en": "AI Tutors: Beyond Correct Answers to True Understanding",
@@ -7002,8 +7106,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D0E4D3"
+      "src": "https://images.unsplash.com/photo-1573164713619-24c711fe7878?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C4DDC6"
     },
     "title": {
       "en": "LLM Tutors Show Gaps in Adapting to Diverse Student Solutions",
@@ -7408,8 +7512,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CFE3D2"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#CCE1CE"
     },
     "title": {
       "en": "AI Tutor Interactions Offer Subtle Clues to Student Performance, Especially for Struggling Learners",
@@ -8114,108 +8218,6 @@
       "url": "https://www.sciencedaily.com/releases/2026/10/261022081304.htm"
     },
     "sourceGuid": "https://www.sciencedaily.com/releases/2026/10/261022081304.htm",
-    "status": "published"
-  },
-  {
-    "slug": "the-unseen-crisis-who-will-care-for-tomorrows-children-as-home-based-providers-a",
-    "category": "early-childhood",
-    "issue": "Vol. 05",
-    "publishedAt": "2026-10-23T05:00:00.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://i0.wp.com/hechingerreport.org/wp-content/uploads/2026/10/EC-aging-workforce-1-scaled.jpg?fit=1024%2C683&amp;ssl=1",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "The Unseen Crisis: Who Will Care for Tomorrow's Children as Home-Based Providers Age Out?",
-      "ja": "見えない危機：家庭的保育の担い手が高齢化する中、未来の子どもたちを誰が育むのか"
-    },
-    "dek": {
-      "en": "A new report from the US highlights a demographic challenge in early childhood care, as experienced home-based providers near retirement with few younger replacements in sight.",
-      "ja": "米国からの報告は、家庭的保育の担い手が高齢化し、引退時期を迎える中で、後継者が不足しているという乳幼児ケアの人口動態的課題を浮き彫りにしています。"
-    },
-    "author": {
-      "en": "WORLD STUDY TOKYO Editors",
-      "ja": "WORLD STUDY TOKYO 編集部"
-    },
-    "location": {
-      "en": "Washington D.C.",
-      "ja": "ワシントンD.C."
-    },
-    "tags": [
-      {
-        "en": "Child Care",
-        "ja": "保育"
-      },
-      {
-        "en": "Early Childhood Education",
-        "ja": "幼児教育"
-      },
-      {
-        "en": "Workforce",
-        "ja": "労働力"
-      },
-      {
-        "en": "Demographics",
-        "ja": "人口動態"
-      }
-    ],
-    "body": {
-      "en": [
-        "The Hechinger Report recently highlighted a significant demographic shift impacting home-based child care in the United States. Many of the dedicated individuals who provide these crucial services from their own homes are over 50 years old, raising concerns about who will step in to replace them as they retire.",
-        "This form of child care, often known as family child care, is highly valued by parents for its intimate settings, smaller group sizes, and often more flexible schedules compared to larger institutional centers. It offers a warm, personal environment that can be particularly beneficial for infants and toddlers, serving as a vital support for working families. The Hechinger Report's central question frames the challenge clearly:",
-        "> \"Most home-based child care is run by people over 50. Who is going to replace them?\"",
-        "Consider Sylvia Crews in Washington D.C., who embodies this trend. With over two decades in early childhood education, she has spent the last ten years running LTH Infants and Toddlers Center — an abbreviation for “loving, tender home” — from her residence since 2015. Her story illustrates the deep, personal connections these providers build with the children and families they serve.",
-        "The impending retirement of such experienced caregivers poses a dual challenge. It's not just about a reduction in available slots, but also the loss of invaluable experience, community trust, and the unique, nurturing environments they create. The profession itself often struggles with low wages and limited benefits, making it difficult to attract younger individuals to fill this critical gap.",
-        "Addressing this requires concerted effort. Solutions might include policy initiatives to improve compensation and benefits for home-based providers, enhanced training and mentorship programs for new entrants, and greater public recognition of the essential role these educators play. Without proactive measures, families across the US may face increasing difficulty finding affordable and high-quality early child care."
-      ],
-      "ja": [
-        "米国の家庭的保育に、重要な変化が訪れていることを The Hechinger Report が報じました。自宅で子どもたちを預かるこの大切なサービスを担う多くの専門家が50歳を超えており、彼らが引退した後の担い手不足が深刻な懸念となっています。",
-        "家庭的保育（ファミリーチャイルドケアとも呼ばれる）は、大規模な保育施設とは異なり、少人数制で家庭的な雰囲気の中で子どもを育てられるため、多くの保護者から高く評価されています。特に乳幼児にとっては、きめ細やかなケアと柔軟な預かり時間が、共働き家庭にとって不可欠な選択肢となっています。The Hechinger Report はこの課題を問いかけます。",
-        "> 「家庭的保育の多くは50歳以上の人々によって運営されている。彼らの後を継ぐのは誰なのか？」",
-        "例えば、ワシントンD.C.で「LTH Infants and Toddlers Center」（「愛情あふれる温かい家」の略）を2015年から運営するシルビア・クルーズ氏もその一人です。彼女は幼児教育に20年以上の経験を持ち、この10年間は自宅で子どもたちを見守ってきました。彼女のような長年の経験を持つ保育者が、子どもたちとその家庭に深く寄り添う姿は、このサービスの価値を物語っています。",
-        "経験豊富な保育者が引退していくことは、単に預け先の減少にとどまりません。長年培われた専門知識、地域社会からの信頼、そして子どもたちに提供されてきた独自の温かい環境が失われることを意味します。この職業は、社会にとって極めて重要であるにもかかわらず、給与水準が低く、福利厚生も十分でないことが多く、若い世代が新たに参入しにくいという構造的な課題を抱えています。",
-        "この課題に対処するには、包括的な対策が求められます。家庭的保育の提供者に対する報酬や福利厚生の改善、新規参入者向けの充実した研修やメンター制度の導入、そしてこの仕事が社会に果たす役割への認識を高めることが必要です。具体的な対策が講じられなければ、米国中の家庭が質の高い、手頃な価格の乳幼児ケアを見つけることがますます困難になるでしょう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine your child's favorite small, neighborhood daycare, run by a kind, experienced person who knows every child by name and understands each family's rhythm. Now imagine that person is nearing retirement, and there's no one younger eager to take over because the pay is low and the work is demanding. That's the essence of the demographic challenge highlighted in the US report regarding home-based child care.",
-        "For Tokyo families, this trend underscores a broader concern about the availability of flexible, intimate early childhood care. While large-scale licensed保育園 (hoikuen) are common, many parents still seek smaller settings like family daycares or private babysitters, particularly for infants, due to the personalized attention they offer. If the global pool of experienced caregivers shrinks, it could impact the accessibility and cost of such trusted, flexible services in Tokyo.",
-        "This is not an immediate policy shift, but a demographic trend that could show tangible impacts within 5-10 years. The timeframe is largely gated by two factors: a continued decline in Japan's birthrate, which paradoxically can reduce the absolute number of children needing care but intensify the demand for specific types of care, and the slow pace of attracting and retaining new, qualified保育士 (hoikushi — child care workers) into the field, especially for smaller-scale operations. Policy decisions by the Ministry of Health, Labour and Welfare (厚生労働省) or local governments to better support these models could accelerate or mitigate the impact.",
-        "While direct home-based child care (家庭的保育事業) is a smaller component of Japan's overall system compared to larger institutional保育園, the underlying issue mirrors Japan's persistent保育士不足 (child care worker shortage). Institutions like the 東京都教育委員会 (Tokyo Metropolitan Board of Education) and the厚生労働省 are constantly exploring incentives to attract new保育士. However, the challenge of retaining experienced, often older staff and bringing in younger generations remains. This issue also resonates with the availability of private babysitting services, which often rely on a network of experienced individuals, many of whom are older."
-      ],
-      "ja": [
-        "お子さまが通う近所の小さな保育施設を想像してみてください。そこでは、子ども一人ひとりの名前を覚え、各家庭のリズムを理解してくれる、ベテランの温かい先生がいます。しかし、その先生がもうすぐ引退を迎えるのに、低賃金や仕事の厳しさから、若い世代が後を継ぎたがらないとしたらどうでしょう。米国で報じられた家庭的保育の人口動態的課題は、まさにこの状況を指しています。",
-        "東京で子育てをするご家庭にとって、このトレンドは、きめ細かく柔軟な乳幼児ケアの選択肢が将来どうなるかという、より大きな懸念を示唆しています。大規模な認可保育園が主流ですが、多くの保護者は、特に乳幼児向けに、より個人的なケアを受けられる家庭的保育やベビーシッターといった小規模なサービスを求めています。もし世界的に経験豊富な保育者の層が薄くなれば、東京でも信頼できる柔軟なサービスの利用しやすさや費用に影響が出る可能性があります。",
-        "これは即座の政策変更というよりは、人口動態的なトレンドであり、具体的な影響が顕在化するのは5年から10年後かもしれません。その期間を左右するのは、日本の出生率の継続的な低下（皮肉にも、ケアを必要とする子どもの絶対数を減らす一方で、特定の種類のケアへの需要を高める可能性があります）と、特に小規模な運営において、資格を持つ新たな保育士を誘致し、定着させることの難しさです。厚生労働省や地方自治体が、こうした小規模モデルへの支援を強化する政策を打ち出すかどうかが、影響を加速させるか緩和するかの鍵となるでしょう。",
-        "日本における家庭的保育事業は、大規模な認可保育園に比べると全体の一部ですが、その根底にある課題は、日本の慢性的な保育士不足と共通しています。東京都教育委員会や厚生労働省は、新たな保育士を確保するための様々なインセンティブを常に模索しています。しかし、経験豊富なベテラン保育士（多くが高齢者）の定着と、若い世代の参入を促すことは依然として課題です。この問題は、経験豊富な個人に頼ることが多いプライベートのベビーシッターサービスの供給状況にも通じるものがあります。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Aging caregivers, looming child care gap.",
-        "ja": "高齢化する保育者、迫る保育の空白。"
-      },
-      "whoForWhat": {
-        "en": "For Tokyo families with infants or toddlers seeking flexible, intimate early childhood care, this story highlights the global challenge of sustaining such services amidst an aging workforce.",
-        "ja": "乳幼児を抱え、きめ細やかな家庭的保育を求める東京の保護者にとって、高齢化に伴う保育者不足は世界共通の課題であることを示唆します。"
-      },
-      "vsJapanContext": {
-        "en": "This trend resonates with the challenges in Japan's 保育士 (child care worker) workforce, where an aging demographic and difficulty attracting new talent contribute to ongoing shortages, particularly in urban centers and for specific age groups.",
-        "ja": "日本の保育士不足問題と共通点が多く、特に都市部や特定の年齢層における保育の担い手不足は、高齢化と若年層の参入困難という構造的な課題を抱えています。"
-      },
-      "tokyoNote": {
-        "en": "While home-based child care is less common in Tokyo than larger 保育園, the underlying issue of an aging care workforce and attracting new talent is highly relevant. Tokyo families often rely on grandparents or private services, which face similar demographic pressures.",
-        "ja": "東京では大規模な認可保育園が主流ですが、家庭的保育の担い手高齢化と後継者不足は、日本の保育士不足と根は同じです。特に祖父母のサポートや、ベビーシッターなどの個別サービスに頼る家庭にとっては、将来の選択肢に影響を与える可能性があります。"
-      }
-    },
-    "source": {
-      "name": "The Hechinger Report",
-      "url": "https://hechingerreport.org/most-home-based-child-care-is-run-by-people-over-50-who-is-going-to-replace-them/"
-    },
-    "sourceGuid": "https://hechingerreport.org/?p=118324",
     "status": "published"
   }
 ]
