@@ -1,5 +1,110 @@
 [
   {
+    "slug": "why-ai-tutors-give-away-answers-too-soon-and-how-a-new-system-tries-to-force-the",
+    "category": "ai-edu",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-21T08:30:49.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#CCE1CE"
+    },
+    "title": {
+      "en": "Why AI Tutors Give Away Answers Too Soon — And How a New System Tries to Force Them to Listen",
+      "ja": "AI講師はなぜ答えを急いでしまうのか——知識グラフ制御で対話を保つ新システム「KMAP-E」の試み"
+    },
+    "dek": {
+      "en": "Large language models often spoil the answer before a student can reason it out. A new peer-learning architecture attempts to engineer the friction back into the tutoring session.",
+      "ja": "生成AIの家庭教師は、生徒が自分で考える前に答えを教えてしまいがちです。対話のプロセスを制御し、あえて「考えさせる」仕組みの研究が進んでいます。"
+    },
+    "author": {
+      "en": "WORLD STUDY TOKYO Editors",
+      "ja": "WORLD STUDY TOKYO 編集部"
+    },
+    "location": {
+      "en": "December 21, 2026",
+      "ja": "2026年12月21日"
+    },
+    "tags": [
+      {
+        "en": "AI Education",
+        "ja": "AI教育"
+      },
+      {
+        "en": "EdTech",
+        "ja": "教育テック"
+      },
+      {
+        "en": "Cognitive Science",
+        "ja": "認知科学"
+      },
+      {
+        "en": "Study Methods",
+        "ja": "学習法"
+      }
+    ],
+    "body": {
+      "en": [
+        "Most parents who have sat beside a child using an AI-powered tutor (an artificial intelligence system designed to provide personalized instruction) notice a familiar trap. The system is too eager to help, resolving the student's struggle by offering the complete solution before genuine cognitive friction has occurred. This short-circuiting of the learning process reduces the opportunities for children to construct explanations and correct their own misunderstandings.",
+        "To address this architectural flaw, researchers presented a new system called KMAP-E at arXiv in December 2026. Building on a multi-agent peer-learning architecture (a setup where multiple AI personas interact with the student to simulate a study group), the system uses a prerequisite graph — a structured map of learning dependencies — and scoped subgraphs to constrain what the AI agents are allowed to say and when.",
+        "The core mechanism relies on tracking dialogue evidence. Rather than letting a large language model (a neural network trained on vast amounts of text) wander freely through its parametric knowledge, KMAP-E uses an eight-state interaction record, an explicit inventory of allowable moves, and strict turn constraints to dictate when each agent speaks and what pedagogical moves it can make.",
+        "> KMAP-E received the highest perceived dialogue-diversity rating (4.67/5), but showed neither a short-session test-gain advantage nor a group-level advantage in exploratory LLM-coded dialogue labels.",
+        "The research team tested the system through a formative between-subjects pilot involving nine students in 60-minute sessions. The results offer a sobering check on edtech hype. While KMAP-E scored highest for perceived dialogue diversity among the students, it did not outperform simpler baselines on short-term test gains. In fact, simpler definition-focused approaches and prompt-based knowledge controls produced higher score gains in this brief window.",
+        "The value of this research, therefore, lies not in claiming an immediate academic breakthrough, but in its transparent documentation of trade-offs. The authors candidly acknowledge that controlling dialogue flows via graphs cannot completely erase the vast parametric knowledge stored inside an underlying language model, and that rigorous control systems exact a cost in raw efficiency.",
+        "For families navigating the crowded market of digital learning tools, this study serves as a useful reminder that more sophisticated technology does not automatically translate to deeper learning. The real challenge in educational software is not generating more fluent explanations, but engineering the right kind of productive struggle."
+      ],
+      "ja": [
+        "生成AI（大規模な言語データから文章を生成する人工知能）を活用した家庭教師サービスを子どもが使う場面で、多くの保護者が共通のジレンマに気づいています。AIがあまりにも親切すぎるあまり、生徒が自力で試行錯誤する前に答えを提示してしまいがちなのです。これでは、子どもが自分の言葉で考えを説明したり、間違いを自ら修正したりする貴重な機会が失われてしまいます。",
+        "こうしたAI家庭教師の構造的な弱点に向き合うため、研究グループは2026年12月に新たなシステム「KMAP-E」に関する論文を発表しました。これは、複数のAIエージェント（特定の役割を与えられたAIの分身）がピア・ラーニング（仲間同士の学び合い）を模倣する仕組みを拡張したもので、学習項目の前提関係を示す「知識グラフ（学習事項のつながりを網羅したマップ）」を用いて、AIが発言できる内容とタイミングを厳格に制限します。",
+        "このシステムの核心は、対話の履歴を詳細に記録し、それを制御変数として活用する点にあります。AIが自身の持つ膨大なパラメータ知識（学習済みデータに基づく広範な記憶）に頼って勝手に答えを漏らさないよう、8つの状態変数からなる対話記録や、許可された行動リスト、発言権の制約を組み合わせて、エージェントの振る舞いを細かく管理します。",
+        "> KMAP-Eは最も高い対話の多様性評価を獲得したものの、短時間のセッションにおけるテストの得点上昇や、グループ全体の対話の質において優位性を示すことはできなかった。",
+        "研究チームは9名の学生を対象とした60分間のパイロット実験（本格的な導入の前に行う予備調査）を実施し、その効果を検証しました。結果は、教育テック（教育とテクノロジーを融合させた分野）の過熱気味な宣伝に一考を促すものとなりました。KMAP-Eは「対話が単調にならない」という生徒からの主観的な評価で最高値を記録したものの、短時間のテストにおける得点伸び率では、単純な用語解説型のシステムや、従来のプロンプト制御型の手法に及ばなかったのです。",
+        "この研究の意義は、華々しい学習効果の主張にあるのではなく、システム制御におけるトレードオフ（一長一短）を包み隠さず報告した点にあります。構造化されたグラフによって対話の流れをどれほど縛っても、AIが内部に持つ知識を完全に隠すことは難しく、厳密なコントロールには効率面の代償が伴うことが示されました。",
+        "あふれるデジタル学習ツールから我が子に合うものを選ぶ日本の家庭にとって、この研究は「賢そうなAIほど、本当に子どもを考えさせているか」という視点を持つ大切さを教えてくれます。教育ソフトウェアの本質は、流暢な解説を素早く返すことではなく、子どもが粘り強く考えるための適切な負荷をどう設計するかにあるのです。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "When an AI tutor gives away the answer too quickly, it mimics the over-helpful juku (cram school) instructor who steps in before a student has suffered through the problem. This study looks at how to engineer productive friction into automated learning.",
+        "For Tokyo families balancing a heavy schedule of juku attendance and home study, AI tools are increasingly part of the evening routine. The temptation is to look for apps that promise fast, effortless explanations for difficult entrance-exam concepts.",
+        "This research suggests that systems designed to make conversations feel more conversational and diverse do not automatically yield better short-term test performance. If anything, simpler, more direct methods proved more efficient in the brief study window.",
+        "Japanese edtech developers and publishers like Benesse or Z-Kai are currently navigating this exact tension between conversational AI companionship and rigorous, test-oriented efficiency. The findings remind us that friction is often where learning happens.",
+        "As AI tools find their way into more Tokyo households, the measure of a good system should not be how smoothly it provides answers, but how effectively it teaches a child to find them alone."
+      ],
+      "ja": [
+        "AI家庭教師がすぐに答えを教えてしまう現象は、生徒が悩む前に解説を始めてしまう熱心すぎる塾講師の姿に重なります。今回の研究は、自動化された学びの中に、あえて「考えの摩擦」をどう組み込むかという技術的な試みです。",
+        "中学受験や学校の補習に向け、自宅での学習にAIを取り入れる東京の家庭が増える中、アプリを選ぶ基準は「分かりやすさ」に偏りがちです。しかし研究は、対話の多様性や自然さが必ずしも短時間の得点アップに直結しないことを示しています。",
+        "ベネッセやZ会といった国内の主要な学習サービスが、対話型AIの導入と、テストで点数を取るための効率性との間でバランスを模索する中、この知見は重要な示唆を与えます。効率の良い解説ほど、子どもから「自分で試行錯誤する時間」を奪うリスクがあるからです。",
+        "今後は、単にスムーズに会話できるAIではなく、日本の難関校受験で求められる深い思考力をどう引き出すかが開発の焦点になります。家庭でAIツールを選ぶ際も、答えを早く出すシステムより、子どもが粘り強く考える手助けをしてくれるかを静かに見極める視点が大切です。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Why AI tutors need friction, not just fluent answers",
+        "ja": "AI家庭教師に必要なのは、流暢さより「考える負荷」"
+      },
+      "whoForWhat": {
+        "en": "For Tokyo parents navigating the growing market of AI study tools and weighing their child's independent problem-solving against digital convenience.",
+        "ja": "増えるAI学習ツールのなかで、子どもの自立した思考力とデジタルの便利さのバランスに悩む東京の保護者に向けて。"
+      },
+      "vsJapanContext": {
+        "en": "Connects to the ongoing debate in Japanese juku and correspondence courses like Z-Kai or Benesse over how to integrate generative AI without undermining students' independent problem-solving.",
+        "ja": "Z会やベネッセなどの通信教育や塾が模索する、生成AIの活用と自力で考える力の両立という課題に直結する視点です。"
+      },
+      "tokyoNote": {
+        "en": "While edtech marketing promises instant AI tutors, this study reminds Tokyo families that struggle is an essential ingredient of learning, challenging the rush toward frictionless digital cramming.",
+        "ja": "効率的なAI学習がもてはやされる中、学習における「つまずき」や「遠回り」の本質的な価値をデータで冷静に検証した貴重な研究です。"
+      }
+    },
+    "source": {
+      "name": "arXiv cs.CY",
+      "url": "http://arxiv.org/abs/2612.34283v1"
+    },
+    "sourceGuid": "http://arxiv.org/abs/2612.34283v1",
+    "status": "published"
+  },
+  {
     "slug": "beyond-the-direct-answer-a-guardrailed-ai-tutor-that-teaches-learners-how-to-str",
     "category": "ai-edu",
     "issue": "Vol. 07",
@@ -3207,8 +3312,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1573164713619-24c711fe7878?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#C4DDC6"
+      "src": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#CDE3CF"
     },
     "title": {
       "en": "Are AI Tutors Learning the Syllabus or Your Child? New Research Questions Evaluation Methods",
@@ -3718,8 +3823,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CDE3CF"
+      "src": "https://images.unsplash.com/photo-1517431105194-aaf95f6f47f0?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#F0D2B7"
     },
     "title": {
       "en": "AI's 'Thinking' Differs from Human Brain, Research Suggests",
@@ -6180,8 +6285,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517431105194-aaf95f6f47f0?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#F0D2B7"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#F4DCC4"
     },
     "title": {
       "en": "Understanding Your Brain to Reshape Daily Habits",
@@ -6488,8 +6593,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#F4DCC4"
+      "src": "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D2C5E0"
     },
     "title": {
       "en": "The Silent Language of Sleep: How Brain Waves Shape Memory",
@@ -6896,8 +7001,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CFE3D2"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C8DFCB"
     },
     "title": {
       "en": "AI-Simulated Students Offer New Path to Better AI Tutors",
@@ -7102,8 +7207,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CDE3CF"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D0E4D3"
     },
     "title": {
       "en": "AI Tutors: Beyond Correct Answers to True Understanding",
@@ -7820,8 +7925,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D0E4D3"
+      "src": "https://images.unsplash.com/photo-1573164713619-24c711fe7878?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C4DDC6"
     },
     "title": {
       "en": "AI Tutor Interactions Offer Subtle Clues to Student Performance, Especially for Struggling Learners",
@@ -8118,108 +8223,6 @@
       "url": "https://hechingerreport.org/proof-points-ai-education-meta-analysis/"
     },
     "sourceGuid": "https://hechingerreport.org/?p=118445",
-    "status": "published"
-  },
-  {
-    "slug": "sleep-gummies-with-cannabis-derived-cbn-may-carry-hidden-addiction-risks-new-res",
-    "category": "research",
-    "issue": "Vol. 05",
-    "publishedAt": "2026-10-25T05:08:39.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://www.sciencedaily.com/images/1920/cannabis-sleep-research.webp",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Sleep Gummies with Cannabis-Derived CBN May Carry Hidden Addiction Risks, New Research Suggests",
-      "ja": "睡眠グミに含まれるカンナビノイド「CBN」に依存性リスクの可能性、新たな研究が示唆"
-    },
-    "dek": {
-      "en": "A recent study highlights potential habit-forming properties of cannabinol (CBN), an ingredient found in popular sleep gummies, raising concerns about its long-term effects.",
-      "ja": "人気の睡眠グミに含まれるカンナビノイド「CBN」について、新たな研究が習慣形成の可能性を指摘。長期的な影響への懸念が高まっています。"
-    },
-    "author": {
-      "en": "WORLD STUDY TOKYO Editors",
-      "ja": "WORLD STUDY TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, October 25, 2026",
-      "ja": "東京、2026年10月25日"
-    },
-    "tags": [
-      {
-        "en": "Cannabinoids",
-        "ja": "カンナビノイド"
-      },
-      {
-        "en": "Sleep Aids",
-        "ja": "睡眠補助薬"
-      },
-      {
-        "en": "Drug Regulation",
-        "ja": "薬物規制"
-      },
-      {
-        "en": "Public Health",
-        "ja": "公衆衛生"
-      }
-    ],
-    "body": {
-      "en": [
-        "New research published recently suggests that cannabinol (CBN), a cannabis-derived ingredient often found in sleep gummies, may be more habit-forming than previously understood. The study, conducted by scientists, observed that repeated exposure to CBN caused signs of tolerance and withdrawal symptoms in mice, drawing parallels to the more well-known psychoactive compound, THC.",
-        "CBN has gained popularity as a sleep aid, often marketed as a non-intoxicating alternative to THC, the primary psychoactive component of cannabis. Many users have perceived CBN products as a safer, milder option for improving sleep quality. However, this latest animal study challenges that perception, indicating that even at lower psychoactive levels, CBN could lead to physical dependence over time.",
-        "The research involved administering CBN to mice over a period, carefully monitoring their physiological and behavioral responses. Scientists noted that as exposure continued, the mice required higher doses to achieve the same effects, a classic indicator of tolerance. Furthermore, when CBN administration ceased, the mice exhibited symptoms consistent with withdrawal, including changes in activity levels and anxiety-like behaviors.",
-        "> \"Scientists warn that CBN may carry risks similar to THC, although its long-term effects in humans remain largely unknown.\"",
-        "This finding is significant because, unlike THC, CBN is often not subject to the same stringent regulations in many jurisdictions, leading to its widespread availability in products like sleep gummies, tinctures, and edibles. The lack of comprehensive human studies on CBN's long-term effects and addiction potential has created a knowledge gap that this animal research begins to address.",
-        "While animal studies do not always translate directly to humans, these results serve as a crucial warning. They underscore the need for more rigorous clinical trials to understand CBN's full impact on human health, particularly its potential for dependence and withdrawal. For consumers, the message is one of caution regarding unregulated supplements, especially those derived from cannabis, even if marketed as mild or natural."
-      ],
-      "ja": [
-        "最近発表された新たな研究によると、睡眠用グミによく含まれるカンナビノイド「CBN（カンナビノール）」が、これまで考えられていたよりも習慣形成性を持つ可能性があることが示唆されました。この研究では、マウスにCBNを繰り返し投与した結果、耐性と離脱症状の兆候が確認され、より広く知られている精神活性化合物THCとの類似性が指摘されています。",
-        "CBNは、大麻の主な精神活性成分であるTHCの非陶酔性代替品として、睡眠補助薬として人気を集めてきました。多くの利用者は、CBN製品を睡眠の質を向上させるための、より安全で穏やかな選択肢だと認識しています。しかし、この最新の動物実験は、その認識に疑問を投げかけており、たとえ精神活性作用が低いレベルであっても、CBNが時間とともに身体的依存を引き起こす可能性があることを示しています。",
-        "研究では、マウスに一定期間CBNを投与し、その生理学的および行動学的反応を注意深く観察しました。投与が続くにつれて、マウスが同じ効果を得るためにより高用量を必要とする、という典型的な耐性の指標が確認されました。さらに、CBNの投与を中止すると、活動レベルの変化や不安様行動など、離脱症状と一致する兆候を示しました。",
-        "> 「科学者たちは、CBNがTHCと同様のリスクを伴う可能性があると警告しているが、人間における長期的な影響はほとんど分かっていない。」",
-        "この発見は重要です。なぜなら、THCとは異なり、CBNは多くの地域で同じ厳格な規制の対象となっていないことが多く、睡眠グミ、チンキ剤、食用製品として広く流通しているからです。CBNの長期的な影響や依存性に関する包括的な人間での研究が不足していることが知識のギャップを生んでおり、今回の動物研究はそのギャップを埋め始めるものです。",
-        "動物実験の結果が必ずしも人間に直接当てはまるわけではありませんが、これらの結果は重要な警告として機能します。CBNが人間の健康に与える全体的な影響、特に依存と離脱の可能性を理解するためには、より厳密な臨床試験が必要であることを強調しています。消費者にとっては、特に穏やかまたは自然なものとして販売されている場合でも、規制されていないサプリメント、特に大麻由来の製品については注意を払うべきだというメッセージです。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This new research on CBN sleep gummies, while conducted on mice, offers a timely reminder for Tokyo families about the careful consideration required when choosing supplements, especially those marketed for sleep. In countries like the U.S. and Canada, cannabis-derived products are increasingly common and often perceived as harmless. However, this study suggests that even compounds like CBN, which are less psychoactive than THC, may carry risks of tolerance and dependence, similar to how some over-the-counter medications can lead to reliance if used habitually.",
-        "For Tokyo families, the primary impact of this global trend lies in awareness and caution. While cannabis-derived products like CBN gummies are not legally available in Japan, families traveling abroad or encountering such products online must understand the potential, albeit unconfirmed in humans, risks. This insight is also relevant to the broader conversation around sleep aids and supplements; it highlights that 'natural' or 'mild' labels do not automatically equate to absolute safety, encouraging parents to critically evaluate all substances affecting family well-being.",
-        "The timeframe for this finding to directly impact daily life in Tokyo is primarily immediate in terms of informing international travel choices and online purchasing decisions. For domestic policy or product availability, Japan's existing strict regulations on cannabis and related compounds mean that legal CBN products are unlikely to appear in the short to medium term (within 5-10 years). Any potential shift would be gated by significant changes in national drug policy, which is a long and complex process.",
-        "In Japan, the Ministry of Health, Labour and Welfare (厚生労働省) maintains a very cautious stance on cannabis and its derivatives, including cannabinoids like CBN, which are typically classified under strict drug control laws. While there isn't a direct Japanese counterpart to commercially available CBN sleep gummies, the general principle of caution against unregulated supplements and the emphasis on consulting medical professionals for sleep issues aligns with the Ministry's public health guidance. This research reinforces the need for vigilance against any substance that lacks robust human safety data, regardless of its origin."
-      ],
-      "ja": [
-        "マウスを使った今回のCBN睡眠グミに関する研究は、東京のご家庭にとって、サプリメント、特に睡眠目的で販売されるものを選ぶ際の慎重な検討を促す時宜を得た注意喚起となります。米国やカナダのような国では、大麻由来の製品が普及しつつあり、無害だと認識されがちです。しかし、この研究は、THCよりも精神活性作用が低いCBNのような化合物でさえ、習慣的な使用によって耐性や依存のリスクを伴う可能性を示唆しており、これは一部の市販薬が習慣化によって依存につながるのと似ています。",
-        "東京のご家庭にとって、この世界的トレンドの主な影響は、認識と注意喚起にあります。CBNグミのような大麻由来の製品は日本では合法的に入手できませんが、海外旅行中やオンラインでこのような製品に遭遇する可能性のあるご家庭は、人間での未確認ではあるものの、潜在的なリスクを理解しておく必要があります。この知見は、睡眠補助薬やサプリメント全般に関する議論にも関連しており、「自然」や「穏やか」といった表示が必ずしも絶対的な安全を意味しないことを浮き彫りにし、保護者が家族の健康に影響するあらゆる物質を批判的に評価するよう促します。",
-        "この研究結果が東京の日常生活に直接影響を与える時期は、海外旅行の選択やオンラインでの購入判断という点で、すでに今日から関連性があります。国内の政策や製品の入手可能性については、日本の大麻および関連化合物に対する既存の厳格な規制を考慮すると、合法的なCBN製品が短期から中期（5～10年以内）で登場する可能性は低いでしょう。いかなる変化も、国の薬物政策における大きな変更によって左右されるため、これは長く複雑なプロセスです。",
-        "日本では、厚生労働省が大麻およびその誘導体、CBNのようなカンナビノイドに対しても非常に慎重な姿勢を維持しており、通常は厳格な薬物規制法の対象となっています。市販のCBN睡眠グミに直接的な日本版の製品はありませんが、規制されていないサプリメントへの一般的な注意喚起や、睡眠問題については医療専門家に相談することの重要性は、厚生労働省の公衆衛生指導と一致しています。この研究は、その起源に関わらず、確固たる人間での安全性データが不足している物質に対しては警戒が必要であることを改めて強調するものです。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Cannabis-derived sleep aid CBN shows addiction risk in mice.",
-        "ja": "睡眠グミのCBN、マウスで依存性リスクが判明。"
-      },
-      "whoForWhat": {
-        "en": "For Tokyo families who travel internationally or engage in online shopping, this research offers a critical perspective on the safety of popular sleep supplements and the importance of understanding regulatory differences across countries.",
-        "ja": "海外旅行をするご家庭やオンラインで製品を探すご家庭にとって、人気の睡眠サプリメントの安全性、および各国の規制の違いを理解する上で重要な情報です。"
-      },
-      "vsJapanContext": {
-        "en": "This finding contrasts sharply with Japan's strict regulatory framework for cannabis and its derivatives, where such products are illegal, highlighting the need for vigilance when encountering them abroad.",
-        "ja": "日本が大麻およびその誘導体に対して厳格な規制を設けている現状とは対照的であり、海外でこのような製品に遭遇する際の注意喚起となります。"
-      },
-      "tokyoNote": {
-        "en": "Tokyo parents should be aware that while these products are not legal in Japan, this research underscores a global health concern, emphasizing caution with any unregulated supplement, especially when traveling or shopping online.",
-        "ja": "日本では合法ではないものの、この研究は世界的な健康懸念を浮き彫りにします。特に海外旅行中やオンラインショッピングの際は、未規制のサプリメント全般に慎重な姿勢が求められます。"
-      }
-    },
-    "source": {
-      "name": "ScienceDaily — Child Development",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261024221952.htm"
-    },
-    "sourceGuid": "https://www.sciencedaily.com/releases/2026/10/261024221952.htm",
     "status": "published"
   }
 ]
