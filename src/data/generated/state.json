@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
     "http://arxiv.org/abs/2612.34010v1",
     "http://arxiv.org/abs/2612.34283v1",
     "http://arxiv.org/abs/2612.34661v1",
@@ -379,7 +380,7 @@
     "urn:id:8909",
     "tag:theconversation.com,2011:article/284069"
   ],
-  "lastRunAt": "2026-12-26T23:44:56.809Z",
-  "lastSuccessAt": "2026-12-26T23:44:56.809Z",
-  "totalRuns": 202
+  "lastRunAt": "2026-12-28T00:00:20.219Z",
+  "lastSuccessAt": "2026-12-28T00:00:20.219Z",
+  "totalRuns": 203
 }

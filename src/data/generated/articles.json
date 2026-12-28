@@ -1,5 +1,113 @@
 [
   {
+    "slug": "eduagent-brings-visual-feedback-to-introductory-python-learning",
+    "category": "ai-edu",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-17T07:11:48.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#CFE3D2"
+    },
+    "title": {
+      "en": "EduAgent Brings Visual Feedback to Introductory Python Learning",
+      "ja": "初心者向けPython学習を視覚的フィードバックで支えるAIエージェント「EduAgent」"
+    },
+    "dek": {
+      "en": "A new prototype balances scalable AI tutoring with active student reasoning in large programming classes.",
+      "ja": "大規模なプログラミング講義で学習者の自律性を守りつつ、個別指導をどう拡張するか——新開発の視覚型AIエージェントの試み。"
+    },
+    "author": {
+      "en": "WORLD STUDY TOKYO Editors",
+      "ja": "WORLD STUDY TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / RESEARCH DESK",
+      "ja": "東京 / リサーチデスク"
+    },
+    "tags": [
+      {
+        "en": "Artificial Intelligence",
+        "ja": "人工知能"
+      },
+      {
+        "en": "Programming Education",
+        "ja": "プログラミング教育"
+      },
+      {
+        "en": "EdTech",
+        "ja": "EdTech"
+      },
+      {
+        "en": "Self-Directed Learning",
+        "ja": "自律学習"
+      }
+    ],
+    "body": {
+      "en": [
+        "Researchers have introduced EduAgent, a specialized educational agent designed to teach the Python programming language to beginners while preserving self-directed learning. Developed to address the scaling bottlenecks of large university lecture halls, the system was detailed in a recent preprint released in December 2026.",
+        "Teaching introductory programming to cohorts exceeding 700 students creates immediate logistical friction. Teaching assistants cannot respond to every student query in real time, leading learners to adopt general-purpose large language models. However, standard AI assistants often provide complete answers instantly, which can bypass active reasoning and hinder genuine comprehension.",
+        "To counter this shortcut-seeking tendency, the research team first conducted a formative study with 40 participants to map out how novices actually interact with conversational AI. They found a clear demand for guided tutoring, structured knowledge grounding, and visual learning feedback rather than simple code generation.",
+        "## From Formative Findings to Pilot Testing",
+        "> \"AI agents can provide scalable, on-demand support, but general-purpose tools may give answers too readily, limiting active reasoning and problem-solving.\"",
+        "Armed with these insights, the team built EduAgent as an interactive assistant tailored for Python novices participating in tutorial sessions. The system incorporates visual elements to help learners trace code execution and spot logical errors independently.",
+        "The developers evaluated the prototype in a pilot study involving six undergraduate students. While the sample size remains modest, the qualitative interaction data helped identify crucial interface adjustments needed before a planned campus-wide deployment in large-scale introductory computer science courses.",
+        "The broader challenge for educational technology remains finding the exact boundary between helpful scaffolding and over-assistance. As universities grapple with surging enrollments in computer science, tools like EduAgent represent an effort to keep human-like mentorship alive at scale."
+      ],
+      "ja": [
+        "プログラミング初心者のPython学習を支援し、自律的な問題解決を促す新しいAIエージェント「EduAgent」の試みが発表された。大学などの大規模講義における指導上の課題に対応することを目指したもので、2026年12月に研究プレプリントとして公開された。",
+        "受講者が700名を超えるような大学のプログラミング初級講義では、指導スタッフがすべての質問に即座に答えることは物理的に難しい。そのため多くの学生が一般的なAIチャットツールに頼りがちになるが、汎用AIは答えを直接すぐ提示してしまうことが多く、学習者自身の試行錯誤や深い思考を妨げるという課題があった。",
+        "研究チームはまず40名の参加者を対象とした事前の形成調査を行い、初心者がAIをどのように活用し、どのような指導を求めているかを分析した。その結果、単なるコードの自動生成ではなく、段階的な誘導、構造化された知識の提示、そしてコードの動きが視覚的にわかるフィードバックへの強いニーズが明らかになった。",
+        "## 視覚的フィードバックによる自律支援",
+        "> 「AIエージェントはスケーラブルなサポートを提供できるが、汎用ツールは答えをすぐに出しすぎるため、能動的な推論と問題解決が制限されてしまう。」",
+        "これらの知見をもとに開発されたEduAgentは、チュートリアルなどの学習活動の中で、初心者が自分の力でコードの誤りを見つけられるよう視覚的な手がかりを提供する。開発チームは学部生6名を対象としたパイロット調査を実施し、実際のインタラクションデータを収集した。",
+        "サンプルサイズ自体は小規模であるものの、この初期検証を通じて得られた知見は、今後キャンパス内の大規模な情報科学の講義へ本格導入する際の実用的な改善点として活かされる計画である。",
+        "学習プラットフォームがどれほど高度になっても、学習者自身の考える時間を奪わない設計をどう維持するかは、これからの教育工学全体における共通の問いであり続けている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In simple terms, this research addresses a universal frustration in modern education: when a student gets stuck on a coding problem at home, waiting hours for an instructor is impractical, but asking a general AI gives away the answer without teaching the logic.",
+        "For Tokyo families, this tension is increasingly visible not only in university computer science departments but also in the thriving after-school programming and juku (cram school) market, where 9-year-olds and teenagers prepare for programming sections in school exams and university admissions.",
+        "We can expect to see edtech platforms in Japan adopt similar guarded AI architectures within the next 2 to 3 years, as major providers move away from simple answer-keys toward interactive Socratic tutors that guide rather than tell.",
+        "Domestically, platforms like Atama+ or EdTech solutions deployed by major providers such as Z-kai and Benesse are already navigating this exact balance between automated hints and student autonomy.",
+        "The real test for Tokyo students will not be finding access to AI tutors, but learning how to use tools that demand active struggle rather than passive copying."
+      ],
+      "ja": [
+        "一言で言えば、この研究は「家でプログラミングの課題につまずいたとき、先生の返信を何時間も待つか、AIに答えをすぐ教えてもらうか」という現代の学習者が直面するジレンマに対するアプローチです。",
+        "東京で子どもの学びに向き合うご家庭にとっても、この問題は決して他人事ではありません。中学受験におけるプログラミング的思考の導入や、大学入学共通テストでの情報科目対策、さらには民間のプログラミング教室に至るまで、子どもたちが自力で考える力をどう育てるかは共通の関心事です。",
+        "日本の民間教育市場や主要な通信教育では、今後1〜3年のうちに、単に答えを出すだけでなく段階的にヒントを出す対話型AI指導機能の導入が進むと見られます。",
+        "国内では、AI教材の「atama+（アタマプラス）」や、Z会・ベネッセなどの大手教育サービスが、自動化された個別最適化学習と学習者自身の試行錯誤のバランスをどのように取るかという課題にすでに取り組んでいます。",
+        "東京の学習者にとって重要なのは、AIの便利さに頼りきることではなく、自ら試行錯誤するプロセスを伴った学びの環境をどう選ぶかという点にあります。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "An AI tutor designed to guide Python novices without spoiling the answer.",
+        "ja": "答えを教えすぎない、初心者向けPython学習AI"
+      },
+      "whoForWhat": {
+        "en": "For Tokyo families with teenagers navigating programming coursework or university entrance requirements who want to understand how AI tools support learning without eroding critical thinking.",
+        "ja": "プログラミング学習や大学入試の情報科目に向き合う子どもを持つ、東京の家庭のための記事。"
+      },
+      "vsJapanContext": {
+        "en": "Compares with the digital learning tools deployed by Japanese providers like Z-kai, Benesse, and Atama+, where balancing AI assistance with independent problem-solving is an active design challenge.",
+        "ja": "Z会やベネッセ、atama+などの国内の個別最適化AI教材における「答えを教えすぎない設計」の議論と軌を一にするアプローチ。"
+      },
+      "tokyoNote": {
+        "en": "As programming becomes a standard component of entrance exams in Japan, the demand for AI tutoring that fosters genuine comprehension rather than rote code-copying will only accelerate across Tokyo's after-school market.",
+        "ja": "プログラミング教育が学校現場や入試に組み込まれる中、単なる解答の丸写しではなく思考力を育てるAI活用のあり方は、今後の東京の学習塾や通信教育選びの重要な基準になっていきます。"
+      }
+    },
+    "source": {
+      "name": "arXiv cs.CY",
+      "url": "http://arxiv.org/abs/2612.28067v1"
+    },
+    "sourceGuid": "http://arxiv.org/abs/2612.28067v1",
+    "status": "published"
+  },
+  {
     "slug": "bridging-the-gap-between-classroom-theory-and-systems-engineering-with-llm-tutor",
     "category": "ai-edu",
     "issue": "Vol. 07",
@@ -524,8 +632,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1561089489-f13d5e730d72?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D2E4D5"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D0E4D3"
     },
     "title": {
       "en": "Getting It Done or Learning to Do It? How Programming Students Navigate Generative AI",
@@ -1042,8 +1150,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CFE3D2"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C8DFCB"
     },
     "title": {
       "en": "When AI Math Homework Invades the Kitchen Table",
@@ -1146,8 +1254,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D0E4D3"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#CFE3D2"
     },
     "title": {
       "en": "When Optimizing AI Tutors Breaks Them: The Pitfall of Automated Scoring",
@@ -3416,8 +3524,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#C8DFCB"
+      "src": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#EFD0B5"
     },
     "title": {
       "en": "Are AI Tutors Learning the Syllabus or Your Child? New Research Questions Evaluation Methods",
@@ -4653,8 +4761,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#EFD0B5"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#F4DCC4"
     },
     "title": {
       "en": "The Silent Teacher: How Home Spaces Shape Learning",
@@ -5061,8 +5169,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#F4DCC4"
+      "src": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#DCD2E7"
     },
     "title": {
       "en": "AI Coding Tutors: Human-Like Voice Doesn't Guarantee Accuracy for Young Learners",
@@ -5573,8 +5681,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#DCD2E7"
+      "src": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D5C9E2"
     },
     "title": {
       "en": "Beyond Calculation: Brain Differences May Explain Persistent Math Struggles",
@@ -6697,8 +6805,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#D9CFE5"
+      "src": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#DCD2E7"
     },
     "title": {
       "en": "The Silent Language of Sleep: How Brain Waves Shape Memory",
@@ -7105,8 +7213,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CFE3D2"
+      "src": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#CDE3CF"
     },
     "title": {
       "en": "AI-Simulated Students Offer New Path to Better AI Tutors",
@@ -7311,8 +7419,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CDE3CF"
+      "src": "https://images.unsplash.com/photo-1573164713619-24c711fe7878?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#C4DDC6"
     },
     "title": {
       "en": "AI Tutors: Beyond Correct Answers to True Understanding",
@@ -8029,8 +8137,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#CCE1CE"
+      "src": "https://images.unsplash.com/photo-1561089489-f13d5e730d72?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#D2E4D5"
     },
     "title": {
       "en": "AI Tutor Interactions Offer Subtle Clues to Student Performance, Especially for Struggling Learners",
@@ -8121,110 +8229,6 @@
       "url": "http://arxiv.org/abs/2610.33488v1"
     },
     "sourceGuid": "http://arxiv.org/abs/2610.33488v1",
-    "status": "published"
-  },
-  {
-    "slug": "befriending-anxiety-learning-to-relate-not-eradicate",
-    "category": "methods",
-    "issue": "Vol. 05",
-    "publishedAt": "2026-10-26T10:00:00.000Z",
-    "readingMinutes": 6,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1521405924368-64c5b84bec60?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#B2D6EC"
-    },
-    "title": {
-      "en": "Befriending Anxiety: Learning to Relate, Not Eradicate",
-      "ja": "不安との新しい関係：排除ではなく「付き合い方」を学ぶ"
-    },
-    "dek": {
-      "en": "A personal journey through severe anxiety highlights a crucial insight: true well-being comes not from eliminating difficult emotions, but from understanding and reframing our relationship with them.",
-      "ja": "深刻な不安を経験した筆者の個人的な旅は、重要な洞察を提示します。真の心の健康は、困難な感情を排除することではなく、それらとの関係を理解し、再構築することから生まれます。"
-    },
-    "author": {
-      "en": "WORLD STUDY TOKYO Editors",
-      "ja": "WORLD STUDY TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, October 26, 2026",
-      "ja": "東京、2026年10月26日"
-    },
-    "tags": [
-      {
-        "en": "Anxiety",
-        "ja": "不安"
-      },
-      {
-        "en": "Emotional Regulation",
-        "ja": "感情の調整"
-      },
-      {
-        "en": "Mental Health",
-        "ja": "メンタルヘルス"
-      },
-      {
-        "en": "Parenting",
-        "ja": "子育て"
-      }
-    ],
-    "body": {
-      "en": [
-        "In a recent dispatch, author India Sturgis shared her profound personal experience with debilitating anxiety, which at one point required hospitalization. Her journey led her to a significant realization: anxiety is not an enemy to be vanquished, but an inherent part of the human experience that we can learn to relate to differently. This perspective challenges the common impulse to suppress or eliminate anxious feelings, proposing instead a path of acceptance and re-engagement.",
-        "For families navigating the pressures of modern life, especially those with children facing academic or social challenges, this insight offers a powerful shift. Rather than teaching children to fear or fight their anxiety, the approach suggests fostering a mindset where these feelings are acknowledged as signals, not threats. This can be particularly relevant in high-stakes environments, helping young people develop resilience (困難に直面した際に立ち直る力) and emotional regulation (自分の感情を理解し、適切に管理する能力) from an early age.",
-        "The core of this learning involves a cognitive reframing (物事の捉え方を変えること). Instead of viewing anxiety as a sign of weakness or failure, one learns to see it as a natural response to uncertainty or perceived challenge. This doesn't mean ignoring the discomfort, but rather observing it without judgment and choosing how to respond, rather than reacting impulsively. For instance, a child feeling anxious before a test might be taught to recognize the physical sensations of anxiety, label them, and then redirect their focus to their preparation, rather than spiraling into panic.",
-        "This shift in perspective can empower individuals to regain a sense of agency over their emotional landscape. By understanding that they cannot eradicate anxiety completely, but can change their relationship with it, they move from a state of passive suffering to active coping. This involves developing a toolkit of strategies, from mindfulness practices (今この瞬間に意識を向ける練習) to practical problem-solving, tailored to manage anxious moments.",
-        "> You can’t eradicate what is part of you – but you can change how you relate to it.",
-        "The implications for parenting are clear: modeling healthy ways to acknowledge and process anxiety can be more beneficial than trying to shield children from all discomfort. Open conversations about feelings, validating a child's experiences, and demonstrating coping mechanisms can build a foundation for lifelong emotional intelligence. This approach encourages parents to be guides in understanding emotions, rather than enforcers of an anxiety-free existence.",
-        "Looking ahead, this emphasis on relating to anxiety rather than eradicating it could influence educational practices. Schools might integrate more social-emotional learning (感情や社会性を育む学習) curricula that teach these reframing techniques. For parents, understanding this dynamic can inform choices about how to support children through stressful periods, moving beyond simple reassurance to practical skill-building in emotional self-management."
-      ],
-      "ja": [
-        "先日、作家のインディア・スタージス氏は、かつて入院を要するほど深刻だった自身の不安との闘いについて、率直な経験を語りました。彼女の旅路は、不安は打ち負かすべき敵ではなく、人間の経験に内在する一部であり、それとの関係性を変えることができるという重要な洞察へと導きました。この視点は、不安な感情を抑圧したり排除しようとする一般的な衝動に異を唱え、むしろ受け入れ、新たな形で向き合う道を示唆しています。",
-        "現代生活のプレッシャーに直面するご家庭、特に学業や社会的な課題に直面しているお子さんを持つご家庭にとって、この洞察は大きな変化をもたらす可能性があります。子どもたちに不安を恐れたり戦ったりすることを教えるのではなく、これらの感情を脅威ではなく「信号」として認識するよう促す考え方です。これは、特に競争の激しい環境において、若者がレジリエンス（困難に直面した際に立ち直る力）と感情の調整（自分の感情を理解し、適切に管理する能力）を幼い頃から育む上で、特に関係が深いと言えるでしょう。",
-        "この学びの核心は、認知の再構築（物事の捉え方を変えること）にあります。不安を弱さや失敗の兆候と見なす代わりに、不確実性や認識された課題に対する自然な反応として捉えることを学びます。これは不快感を無視するということではなく、判断せずに観察し、衝動的に反応するのではなく、どのように対応するかを選択するということです。例えば、試験前に不安を感じる子どもには、不安の身体的感覚を認識し、それを言葉で表現し、パニックに陥るのではなく準備に焦点を戻す方法を教えることができます。",
-        "この視点の変化は、個人が自身の感情の状況に対して主体性を取り戻す力を与えます。不安を完全に根絶することはできないが、それとの関係を変えることはできると理解することで、受動的な苦痛の状態から能動的な対処へと移行します。これには、マインドフルネスの実践（今この瞬間に意識を向ける練習）から実践的な問題解決まで、不安な瞬間に対応するための戦略のツールキットを開発することが含まれます。",
-        "> あなたの一部であるものを根絶することはできませんが、それとの関係を変えることはできます。",
-        "子育てへの示唆は明確です。子どもたちをあらゆる不快感から守ろうとするよりも、不安を認識し、処理する健全な方法を親が示すことの方が有益です。感情についてオープンに話し合い、子どもの経験を肯定し、対処メカニズムを示すことは、生涯にわたる感情的知性（EQ）の基盤を築きます。このアプローチは、親が不安のない存在を強制するのではなく、感情を理解するためのガイドとなることを促します。",
-        "今後、不安を根絶するのではなく、それと向き合うことへの重点は、教育実践に影響を与える可能性があります。学校は、これらの再構築技術を教えるソーシャル・エモーショナル・ラーニング（感情や社会性を育む学習）のカリキュラムをより多く取り入れるかもしれません。保護者にとっては、このダイナミクスを理解することで、単なる安心させるだけでなく、感情の自己管理における実践的なスキル構築を通じて、ストレスの多い時期に子どもをサポートする方法についての選択に役立つでしょう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "For Tokyo families, the idea of 'befriending anxiety' offers a refreshing counterpoint to a culture that often emphasizes overcoming challenges through sheer effort. Instead of viewing anxiety as a hurdle to be cleared before a big exam or an international school interview, this approach suggests acknowledging its presence and learning to navigate it. It's like teaching a child to recognize the sound of a distant ambulance not as a cause for panic, but as a signal that the city is alive, prompting them to simply check their surroundings.",
-        "This shift could plausibly impact how Tokyo families approach academic pressure and admissions. If schools and universities, particularly those with a holistic admissions (学力試験だけでなく、課外活動や面接などで人物全体を評価する入試方式) focus like international schools or universities offering 総合型選抜 (旧AO入試。学力試験より書類・面接・小論文を重視する入試方式), begin to value self-awareness and emotional regulation, parents might prioritize these skills. It could mean focusing less on simply achieving perfect scores and more on developing a child's ability to articulate their feelings and strategies for managing stress.",
-        "The timeframe for such a shift in the broader Tokyo education landscape is likely 3-5 years, gated by how quickly progressive private schools and international schools adopt these frameworks into their pastoral care and curriculum. While MEXT (文部科学省) curriculum reforms move slower, the private juku (学習塾) market could also respond if parents begin to demand support for emotional resilience alongside academic coaching.",
-        "In Japan, while direct programs for 'befriending anxiety' are not yet mainstream, there are institutions moving towards a more holistic view of student well-being. N高等学校・S高等学校 (N High School / S High School), for example, emphasizes mental health support and diverse learning paths, implicitly acknowledging the emotional landscape of its students. However, the explicit teaching of reframing anxiety as a signal rather than an enemy remains an area with significant potential for growth in the Japanese educational context."
-      ],
-      "ja": [
-        "東京のご家庭にとって、「不安と友達になる」という考え方は、しばしば努力による克服を重視する文化の中で、新鮮な視点を提供します。大きな試験やインターナショナルスクールの面接前に、不安を乗り越えるべき障害と捉えるのではなく、その存在を認め、うまく付き合う方法を学ぶというアプローチです。これは、遠くの救急車の音をパニックの原因ではなく、街が生きているという信号として認識し、単に周囲を確認するように子どもに教えることに似ています。",
-        "この変化は、東京のご家庭が学業のプレッシャーや入試にどう向き合うかに影響を与える可能性があります。インターナショナルスクールや総合型選抜（旧AO入試。学力試験だけでなく、書類や面接、小論文などで受験生の総合的な姿勢を評価する大学入試の方式）を重視する大学など、ホリスティック入試（学力試験の点数だけでなく、課外活動・推薦書・面接・エッセイなど人物全体で評価する入試方式）に焦点を当てる学校や大学が、自己認識や感情の調整を重視し始めれば、保護者もこれらのスキルを優先するようになるでしょう。それは、単に完璧な成績を追求するだけでなく、子どもが自分の感情を明確に表現し、ストレスを管理する戦略を育む能力に、より重点を置くことを意味するかもしれません。",
-        "このような変化が東京の教育全体に広がるまでの期間は、3～5年程度と見られます。これは、先進的な私立学校やインターナショナルスクールが、これらのフレームワークを生徒のケアやカリキュラムにどの程度迅速に取り入れるかにかかっています。文部科学省（文科省）のカリキュラム改革はよりゆっくりと進みますが、保護者が学力指導と並行して感情的レジリエンスのサポートを求め始めれば、大手学習塾（じゅく）市場もこれに対応する可能性があります。",
-        "日本において「不安と友達になる」という直接的なプログラムはまだ主流ではありませんが、生徒のウェルビーイングをより包括的に捉える方向へ進んでいる機関は存在します。例えば、N高等学校・S高等学校は、心のケアと多様な学習経路を重視しており、生徒の感情的な側面を暗黙のうちに認識しています。しかし、不安を敵ではなく信号として再構築するという明確な教育は、日本の教育現場において、今後大きく発展する可能性を秘めた分野と言えるでしょう。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Anxiety isn't an enemy to defeat, but a part of us to understand.",
-        "ja": "不安は打ち勝つ敵ではなく、理解し付き合うべき自分の一部。"
-      },
-      "whoForWhat": {
-        "en": "For Tokyo families with children navigating academic pressures or social anxieties, this piece offers a fresh perspective on emotional regulation, shifting from eradication to acceptance and skillful management.",
-        "ja": "学業のプレッシャーや社会的な不安を抱えるお子さんを持つ東京のご家庭へ。感情の調整について、排除ではなく受容と巧みな管理へと視点を変える新たな洞察を提供します。"
-      },
-      "vsJapanContext": {
-        "en": "This approach contrasts with traditional Japanese education's emphasis on perseverance and overcoming difficulties, but aligns with emerging trends in holistic admissions and social-emotional learning at progressive private and international schools in Japan.",
-        "ja": "このアプローチは、忍耐と困難克服を重視する日本の伝統的な教育とは対照的ですが、国内の先進的な私立校やインターナショナルスクールにおけるホリスティック入試や社会性・感情学習の新たなトレンドとは方向性が一致します。"
-      },
-      "tokyoNote": {
-        "en": "In a city where academic success often correlates with intense pressure, understanding anxiety as a signal rather than a flaw can be profoundly liberating. Tokyo parents can model this by openly discussing feelings, fostering resilience, and choosing schools that integrate emotional literacy into their curriculum.",
-        "ja": "学業の成功がしばしば強いプレッシャーと結びつくこの都市において、不安を欠陥ではなく信号として理解することは、非常に解放的です。東京の保護者は、感情についてオープンに話し合い、レジリエンスを育み、感情的リテラシーをカリキュラムに統合している学校を選ぶことで、この姿勢を示すことができます。"
-      }
-    },
-    "source": {
-      "name": "Psyche",
-      "url": "https://psyche.co/ideas/everyone-says-they-have-anxiety-clinical-anxiety-is-different"
-    },
-    "sourceGuid": "urn:id:9082",
     "status": "published"
   }
 ]
